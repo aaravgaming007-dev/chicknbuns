@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>CHICK&#39;N&#39;BUN&#39;S Patna | Best Riverfront Restaurant near Kangan Ghat</title>
+  <meta name="description" content="CHICK&#39;N&#39;BUN&#39;S serves the best chicken burgers, gourmet pizzas, wraps, momos, and milkshakes in Patna City. Visit our premium riverfront lounge near Kangan Ghat, Banks of Ganga.">
+  <meta name="keywords" content="best restaurant in patna, top chicken burgers in patna city, best riverfront cafe near kangan ghat, loaded cheese burst pizza patna, patna cafes, street food patna, restaurants in patna, kangan ghat lounge">
+  
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:title" content="CHICK'N'BUN'S Patna | Best Riverfront Cafe">
+  <meta property="og:description" content="Indulge in crispy burgers, cheese pull pizzas, and thick milkshakes on the banks of Ganga at Patna's best riverfront lounge.">
+  <meta property="og:type" content="website">
+  
+  <!-- CSS Stylesheet & Brand Favicon -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+
+  <!-- LocalBusiness Schema (SEO Structured Data) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "CHICK'N'BUN'S",
+    "image": "https://zephyr-devs.vercel.app/logo.png",
+    "@id": "https://zephyr-devs.vercel.app/#restaurant",
+    "url": "https://zephyr-devs.vercel.app",
+    "telephone": "+919801351304",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Near Kangan Ghat, Banks of Ganga River, Patna City",
+      "addressLocality": "Patna",
+      "addressRegion": "Bihar",
+      "postalCode": "800008",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 25.602640,
+      "longitude": 85.217387
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "23:00"
+    },
+    "servesCuisine": [
+      "Chicken Burgers",
+      "Pizzas",
+      "Beverages",
+      "Snacks"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- --- Page Loading Screen --- -->
+  <div id="page-loader" class="glass-panel" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: var(--bg-darker); z-index: 9999; display: flex; flex-direction: column; justify-content: center; align-items: center; transition: opacity 0.5s ease, visibility 0.5s ease; backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);">
+    <div style="text-align: center;">
+      <!-- Glowing Logo Icon Animation -->
+      <div class="logo-icon animate-float-slow" style="width: 130px; height: 130px; margin: 0 auto 2rem; font-size: 2rem; border-radius: 50%; background: linear-gradient(135deg, var(--accent-neon), var(--accent-gold)); display: flex; align-items: center; justify-content: center; box-shadow: 0 0 50px rgba(255, 170, 0, 0.55); border: 2px solid rgba(255,255,255,0.15); padding: 6px;">
+        <img src="assets/images/logo.png" alt="CHICK'N'BUN'S Logo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%; background: white;">
+      </div>
+      <h2 class="text-gradient" style="font-size: 2.2rem; letter-spacing: 0.1em; margin-bottom: 0.8rem; font-weight: 800; text-transform: uppercase;">CHICK'N'BUN'S</h2>
+      <p style="color: var(--text-secondary); font-size: 0.85rem; letter-spacing: 0.2em; text-transform: uppercase;">Entering the Lounge...</p>
+      
+      <!-- Liquid Glass Progress Bar -->
+      <div style="width: 200px; height: 4px; background: rgba(255,255,255,0.05); border-radius: 10px; margin: 1.5rem auto 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.05);">
+        <div id="loader-bar" style="width: 0%; height: 100%; background: linear-gradient(90deg, var(--accent-neon), var(--accent-gold)); border-radius: 10px; transition: width 0.1s ease; box-shadow: 0 0 10px var(--accent-gold);"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Immersive Live Background Canvas -->
+  <canvas id="live-bg"></canvas>
+
+  <!-- Ambient background glowing orbs -->
+  <div class="bg-orb bg-orb-1 parallax-item" data-scroll-speed="-0.12"></div>
+  <div class="bg-orb bg-orb-2 parallax-item" data-scroll-speed="0.12"></div>
+
+  <!-- --- HEADER / NAVIGATION --- -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon" style="padding: 2px;">
+          <img src="assets/images/logo.png" alt="CHICK'N'BUN'S Logo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%; background: white;">
+        </div>
+        CHICK'N'BUN'S
+      </a>
+      
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="menu.html" class="nav-link">Menu</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="contact.html" class="nav-link">Location</a></li>
+        <li><a href="support.html" class="nav-link">Support</a></li>
+        <li><a href="tel:+919801351304" class="cta-nav">Call to Order</a></li>
+      </ul>
+    </div>
+  </header>
+
+
+  <!-- --- HERO SECTION --- -->
+  <main>
+    <section class="section hero">
+      <div class="hero-content scroll-reveal reveal-float-up">
+        <div class="hero-tag">Kangan Ghat Lounge</div>
+        <h1 class="hero-title text-gradient">
+          FLAME-GRILLED<br><span style="color: var(--accent-gold) !important;">OR FRIED? WE GOT YOU.</span>
+        </h1>
+        <p class="hero-desc">
+          Step into a weightless dining space right on the scenic Kangan Ghat banks. Combining premium street food with a sleek design aesthetic.
+        </p>
+        
+        <div class="hero-ctas">
+          <a href="menu.html" class="btn btn-primary">Explore Menu</a>
+          <a href="contact.html" class="btn btn-secondary">Get Directions</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <h4>4.9 ★</h4>
+            <p>Google Rating</p>
+          </div>
+          <div class="metric-item">
+            <h4>11:00 AM</h4>
+            <p>To 11:00 PM Daily</p>
+          </div>
+          <div class="metric-item">
+            <h4>Riverfront</h4>
+            <p>Kangan Ghat Vibe</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-showcase tilt-card scroll-reveal reveal-scale-up delay-2">
+        <div class="hero-glow"></div>
+        <div class="hero-image-wrapper">
+          <img src="assets/images/burger-banner.jpg" class="tilt-3d-layer" alt="CHICK'N'BUN'S Classic Chicken Cheese Burger">
+        </div>
+
+        <!-- Floating Badges -->
+        <div class="floating-overlay glass-panel overlay-rating tilt-3d-layer-lg animate-float">
+          <div class="overlay-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          </div>
+          <div>
+            <h5>4.9 Star Proof</h5>
+            <p>Near-perfect local rating</p>
+          </div>
+        </div>
+
+        <div class="floating-overlay glass-panel overlay-river tilt-3d-layer-lg animate-float-reverse">
+          <div class="overlay-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          </div>
+          <div>
+            <h5>Riverfront Vibe</h5>
+            <p>Kangan Ghat, Ganga River</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- ANATOMY OF A PREMIUM BURGER (Scroll to Explode) --- -->
+    <section class="section anatomy-section">
+      <div class="anatomy-grid parallax-container">
+        <div class="anatomy-content scroll-reveal reveal-float-up">
+          <div class="hero-tag">The Build</div>
+          <h2>Anatomy of a<br><span class="text-gold">Premium Burger</span></h2>
+          <p>
+            Scroll down to see the premium assembly of Patna's finest comfort food. We craft every layer to absolute perfection, from our custom flame-grilled patties to our melted cheddar glaze.
+          </p>
+          
+          <ul class="anatomy-list">
+            <li><strong>01. Artisan Sesame Bun:</strong> Baked fresh daily, toasted in butter.</li>
+            <li><strong>02. Fresh Green Greens:</strong> Crisp, organic lettuce leaf.</li>
+            <li><strong>03. Vine-Ripened Tomato:</strong> Sliced thin for juicy balance.</li>
+            <li><strong>04. Melted Cheddar Glaze:</strong> Rich, sticky cheddar blanket.</li>
+            <li><strong>05. Flame-Grilled Patty:</strong> Hand-pressed, seasoned patty.</li>
+          </ul>
+        </div>
+        
+        <div class="anatomy-showcase">
+          <!-- Large Exploded Burger Stack -->
+          <div class="exploded-burger-container large-burger">
+            <!-- Bun Top -->
+            <svg class="burger-layer layer-top-bun" viewBox="0 0 300 120" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="bunGradAnatomy" cx="50%" cy="30%" r="50%">
+                  <stop offset="0%" stop-color="#f5b041"/>
+                  <stop offset="70%" stop-color="#d35400"/>
+                  <stop offset="100%" stop-color="#a04000"/>
+                </radialGradient>
+              </defs>
+              <path d="M10 90 C10 20, 290 20, 290 90 C290 100, 10 100, 10 90 Z" fill="url(#bunGradAnatomy)"/>
+              <ellipse cx="70" cy="50" rx="3" ry="6" fill="#fcf3cf" transform="rotate(-15, 70, 50)"/>
+              <ellipse cx="110" cy="35" rx="3" ry="6" fill="#fcf3cf" transform="rotate(10, 110, 35)"/>
+              <ellipse cx="150" cy="30" rx="3" ry="6" fill="#fcf3cf"/>
+              <ellipse cx="190" cy="40" rx="3" ry="6" fill="#fcf3cf" transform="rotate(-10, 190, 40)"/>
+              <ellipse cx="230" cy="55" rx="3" ry="6" fill="#fcf3cf" transform="rotate(20, 230, 55)"/>
+              <ellipse cx="90" cy="70" rx="3" ry="6" fill="#fcf3cf" transform="rotate(30, 90, 70)"/>
+              <ellipse cx="140" cy="65" rx="3" ry="6" fill="#fcf3cf" transform="rotate(-5, 140, 65)"/>
+              <ellipse cx="210" cy="70" rx="3" ry="6" fill="#fcf3cf" transform="rotate(-25, 210, 70)"/>
+            </svg>
+
+            <!-- Crisp Lettuce Leaves -->
+            <svg class="burger-layer layer-lettuce" viewBox="0 0 300 70" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="lettuceGradAnatomy" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#2ecc71"/>
+                  <stop offset="50%" stop-color="#58d68d"/>
+                  <stop offset="100%" stop-color="#28b463"/>
+                </linearGradient>
+              </defs>
+              <path d="M5 25 Q20 5, 45 25 T85 25 T125 25 T165 25 T205 25 T245 25 T285 25 Q295 45, 285 55 T245 45 T205 50 T165 45 T125 50 T85 45 T45 50 T15 45 Z" fill="url(#lettuceGradAnatomy)"/>
+            </svg>
+
+            <!-- Fresh Tomato Slices -->
+            <svg class="burger-layer layer-tomato" viewBox="0 0 300 60" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="tomatoGradAnatomy" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#ec7063"/>
+                  <stop offset="85%" stop-color="#e74c3c"/>
+                  <stop offset="100%" stop-color="#c0392b"/>
+                </radialGradient>
+              </defs>
+              <ellipse cx="90" cy="30" rx="60" ry="22" fill="url(#tomatoGradAnatomy)"/>
+              <ellipse cx="210" cy="30" rx="60" ry="22" fill="url(#tomatoGradAnatomy)"/>
+              <ellipse cx="90" cy="30" rx="45" ry="14" fill="#943126" opacity="0.3"/>
+              <ellipse cx="210" cy="30" rx="45" ry="14" fill="#943126" opacity="0.3"/>
+            </svg>
+
+            <!-- Melting Cheddar Cheese -->
+            <svg class="burger-layer layer-cheese" viewBox="0 0 300 65" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 20 L280 15 L260 50 Q230 65, 210 45 L150 55 Q110 65, 90 40 L40 50 Z" fill="#f4d03f"/>
+            </svg>
+
+            <!-- Flame-Grilled Patty -->
+            <svg class="burger-layer layer-patty" viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="pattyGradAnatomy" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#5e35b1"/>
+                  <stop offset="40%" stop-color="#4e342e"/>
+                  <stop offset="100%" stop-color="#2d1d1a"/>
+                </linearGradient>
+              </defs>
+              <path d="M10 35 C10 10, 310 10, 310 35 C310 65, 290 75, 260 70 C220 75, 100 75, 50 72 C20 70, 10 55, 10 35 Z" fill="url(#pattyGradAnatomy)"/>
+              <path d="M40 25 L80 55 M90 20 L130 50 M140 20 L180 50 M190 20 L230 50 M240 25 L280 55" stroke="#1b0000" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+            </svg>
+
+            <!-- Bun Bottom -->
+            <svg class="burger-layer layer-bottom-bun" viewBox="0 0 300 80" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 20 C10 20, 290 20, 290 20 C290 60, 250 75, 150 75 C50 75, 10 60, 10 20 Z" fill="url(#bunGradAnatomy)"/>
+            </svg>
+          </div>
+
+          <!-- Parallax Floating Ingredients (Lettuce leaf, Chili flakes, French fries, seeds) -->
+          <div class="parallax-layer floating-ingredient" data-parallax-factor="35" style="top: 10%; left: 8%; width: 25px; height: 25px;">
+            <svg viewBox="0 0 24 24"><path d="M12 2L2 22h20Z" fill="#e74c3c"/></svg>
+          </div>
+          <div class="parallax-layer floating-ingredient" data-parallax-factor="-25" style="top: 22%; right: 4%; width: 35px; height: 35px;">
+            <svg viewBox="0 0 24 24"><path d="M17 2v10c0 4-3 7-7 7s-7-3-7-7V2h14Z" fill="#2ecc71"/></svg>
+          </div>
+          <div class="parallax-layer floating-ingredient" data-parallax-factor="45" style="bottom: 12%; left: 10%; width: 14px; height: 18px;">
+            <svg viewBox="0 0 20 20"><ellipse cx="10" cy="10" rx="5" ry="8" fill="#fcf3cf"/></svg>
+          </div>
+          <div class="parallax-layer floating-ingredient" data-parallax-factor="-50" style="bottom: 22%; right: 12%; width: 12px; height: 16px;">
+            <svg viewBox="0 0 20 20"><ellipse cx="10" cy="10" rx="5" ry="8" fill="#fcf3cf" transform="rotate(30, 10, 10)"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- FLOATING REVIEWS CAROUSEL --- -->
+    <section class="reviews-section">
+      <div class="section-header">
+        <h2>What Our Guests Say</h2>
+        <p>Real reviews from Google Maps showing why CHICK'N'BUN'S is Patna's highest-rated chicken cafe.</p>
+      </div>
+
+      <div class="marquee-container">
+        <!-- Row 1: Left to Right -->
+        <div class="marquee-track">
+          <div class="review-card glass-panel">
+            <div class="review-stars">
+              <!-- 5 Stars -->
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="review-text">"Best crispy chicken burger in Patna! Right near Kangan Ghat, perfect place to grab a bite with a river view."</p>
+            <div class="review-author">
+              <div class="author-avatar">A</div>
+              <div class="author-info">
+                <h4>Amit Singh</h4>
+                <span>Local Guide</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card glass-panel">
+            <div class="review-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="review-text">"The Cheese Burst Chicken Loaded Pizza was amazing! The cheese pull was incredible. 10/10!"</p>
+            <div class="review-author">
+              <div class="author-avatar">S</div>
+              <div class="author-info">
+                <h4>Sneha Roy</h4>
+                <span>Google Reviewer</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card glass-panel">
+            <div class="review-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="review-text">"Love their Zinger rolls and shakes. Extremely clean and the interior design is very cool."</p>
+            <div class="review-author">
+              <div class="author-avatar">R</div>
+              <div class="author-info">
+                <h4>Rajeev Kumar</h4>
+                <span>Local Guide</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Duplicate cards for infinite loops -->
+          <div class="review-card glass-panel">
+            <div class="review-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="review-text">"Best crispy chicken burger in Patna! Right near Kangan Ghat, perfect place to grab a bite with a river view."</p>
+            <div class="review-author">
+              <div class="author-avatar">A</div>
+              <div class="author-info">
+                <h4>Amit Singh</h4>
+                <span>Local Guide</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card glass-panel">
+            <div class="review-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="review-text">"The Cheese Burst Chicken Loaded Pizza was amazing! The cheese pull was incredible. 10/10!"</p>
+            <div class="review-author">
+              <div class="author-avatar">S</div>
+              <div class="author-info">
+                <h4>Sneha Roy</h4>
+                <span>Google Reviewer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2: Right to Left -->
+        <div class="marquee-track marquee-track-reverse">
+          <div class="review-card glass-panel">
+            <div class="review-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="review-text">"Awesome ambiance near the Ganga river. Sitting outside with hot Maggi and coffee at night is beautiful."</p>
+            <div class="review-author">
+              <div class="author-avatar">M</div>
+              <div class="author-info">
+                <h4>Manish Kumar</h4>
+                <span>Local Guide</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card glass-panel">
+            <div class="review-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="review-text">"Really good food and clean. Fast service too, highly recommended for pizza lovers."</p>
+            <div class="review-author">
+              <div class="author-avatar">P</div>
+              <div class="author-info">
+                <h4>Pooja S.</h4>
+                <span>Google Reviewer</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card glass-panel">
+            <div class="review-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="review-text">"Their chocolate brownie cup is to die for! Lava cake overflow is fantastic."</p>
+            <div class="review-author">
+              <div class="author-avatar">V</div>
+              <div class="author-info">
+                <h4>Vikas Jha</h4>
+                <span>Google Reviewer</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Duplicate cards for infinite loops -->
+          <div class="review-card glass-panel">
+            <div class="review-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="review-text">"Awesome ambiance near the Ganga river. Sitting outside with hot Maggi and coffee at night is beautiful."</p>
+            <div class="review-author">
+              <div class="author-avatar">M</div>
+              <div class="author-info">
+                <h4>Manish Kumar</h4>
+                <span>Local Guide</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- SIGNATURE HIGHLIGHTS --- -->
+    <section class="section">
+      <div class="section-header scroll-reveal reveal-float-up">
+        <h2>Signature Dishes</h2>
+        <p>Gourmet fast food crafted to elevate standard comfort classics into premium flavors.</p>
+      </div>
+
+      <div class="signature-grid">
+        <!-- Burger -->
+        <div class="signature-card glass-panel tilt-card scroll-reveal reveal-tilt-left delay-1">
+          <div class="signature-img-wrapper">
+            <span class="signature-badge tilt-3d-layer">Signature</span>
+            <img src="assets/images/chicken-burger.jpg" alt="Classic Crispy Chicken Burger">
+          </div>
+          <div class="signature-info tilt-3d-layer">
+            <h3>Crispy Chicken Burger</h3>
+            <p>Double-stacked crunchy fried chicken fillet topped with melted cheese, creamy mayonnaise, and hot chilli sauce in a soft sesame bun.</p>
+            <div class="signature-footer">
+              <span class="signature-price">₹109</span>
+              <a href="menu.html" class="signature-link">
+                View Burgers
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pizza -->
+        <div class="signature-card glass-panel tilt-card scroll-reveal reveal-float-up delay-2">
+          <div class="signature-img-wrapper">
+            <span class="signature-badge tilt-3d-layer">Cheese Burst</span>
+            <img src="assets/images/pizza-cheese-pull.jpg" alt="Chicken Loaded Cheese Burst Pizza">
+          </div>
+          <div class="signature-info tilt-3d-layer">
+            <h3>Loaded Chicken Pizza</h3>
+            <p>Epic cheese pull pizza baked with spicy shredded chicken chunks, fresh bell peppers, red onions, black olives, and premium mozzarella.</p>
+            <div class="signature-footer">
+              <span class="signature-price">₹199</span>
+              <a href="menu.html" class="signature-link">
+                View Pizza
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dessert -->
+        <div class="signature-card glass-panel tilt-card scroll-reveal reveal-tilt-right delay-3">
+          <div class="signature-img-wrapper">
+            <span class="signature-badge tilt-3d-layer">Bestseller</span>
+            <img src="assets/images/chocolate-brownie.jpg" alt="Chocolate Lava Brownie Cup">
+          </div>
+          <div class="signature-info tilt-3d-layer">
+            <h3>Hot Chocolate Lava Brownie</h3>
+            <p>Warm, gooey chocolate lava fudge brownie served in a cup, topped with heavy chocolate chips and overflowing sweet chocolate syrup.</p>
+            <div class="signature-footer">
+              <span class="signature-price">₹99</span>
+              <a href="menu.html" class="signature-link">
+                View Shakes
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- RIVERFRONT VIBE & INSIDE LOOK --- -->
+    <section class="section vibe-section scroll-reveal glass-expand">
+      <div class="vibe-content">
+        <div class="hero-tag">Storefront & Ambiance</div>
+        <h2 style="font-size: 2.2rem; margin-bottom: 1.5rem;">Riverfront Vibe Meet Peaky Aesthetics</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 2rem; font-size: 1.05rem;">
+          CHICK'N'BUN'S offers an atmospheric hangout spot. From the beautiful mural walls and Tommy Shelby Peaky Blinders picture frames inside, to our cozy storefront tables, it is the perfect spot to unwind next to the Ganga River.
+        </p>
+        <a href="contact.html" class="btn btn-secondary">Get Location Details</a>
+      </div>
+
+      <div class="collage-grid">
+        <div class="collage-item tilt-card scroll-reveal reveal-tilt-left delay-1">
+          <img src="assets/images/interior-sign.png" class="tilt-3d-layer" alt="Chick N Buns glowing neon sign and brick interior">
+        </div>
+        <div class="collage-item tilt-card scroll-reveal reveal-tilt-right delay-2">
+          <img src="assets/images/storefront-close.jpg" class="tilt-3d-layer" alt="Chick N Buns cozy entry and seating area">
+        </div>
+        <div class="collage-item tilt-card scroll-reveal reveal-tilt-left delay-3">
+          <img src="assets/images/interior-peaky.jpg" class="tilt-3d-layer" alt="Peaky Blinders theme frames wall decor">
+        </div>
+        <div class="collage-item tilt-card scroll-reveal reveal-tilt-right delay-4">
+          <img src="assets/images/storefront.jpg" class="tilt-3d-layer" alt="Storefront street view seating and plant setup">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- --- FOOTER --- -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="logo" style="margin-bottom: 1rem;">
+          <div class="logo-icon" style="padding: 2px;">
+            <img src="assets/images/logo.png" alt="CHICK'N'BUN'S Logo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%; background: white;">
+          </div>
+          CHICK'N'BUN'S
+        </div>
+        <p>Serving premium comfort street food with high-fidelity aesthetics on the banks of Ganga near Kangan Ghat.</p>
+        <div class="social-links">
+          <a href="https://instagram.com/chick_n_buns" target="_blank" class="social-icon">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>Sitemap</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Explore Menu</a></li>
+          <li><a href="gallery.html">Photo Gallery</a></li>
+          <li><a href="contact.html">Location & Contact</a></li>
+          <li><a href="support.html">Owner Support</a></li>
+          <li><a href="admin.html">Admin Panel</a></li>
+          <li><a href="developers.html">Developers Credits</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Contact Us</h3>
+        <ul class="footer-contact-info">
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <span>Near Kangan Ghat, Banks of Ganga River, Patna, Bihar 800008</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            <a href="tel:+919801351304">+91 98013 51304</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm3.3 15.3L11 13V7h1.5v5.25l3.5 2.1-.7 1.25z"/></svg>
+            <span>11:00 AM - 11:00 PM Daily</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 CHICK'N'BUN'S. All Rights Reserved.</p>
+      <p>Elevated by <a href="developers.html" style="color: var(--accent-gold); text-decoration: underline; font-weight: 700;">Zephyr Devs</a></p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/cart.js"></script>
+
+  <!-- Dynamic Loader Fadeout Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const loader = document.getElementById('page-loader');
+      const bar = document.getElementById('loader-bar');
+      
+      // Simulate loading state progress
+      let progress = 0;
+      const interval = setInterval(() => {
+        progress += Math.random() * 20;
+        if (progress >= 100) {
+          progress = 100;
+          clearInterval(interval);
+          
+          // Complete load
+          setTimeout(() => {
+            loader.style.opacity = '0';
+            loader.style.visibility = 'hidden';
+          }, 300);
+        }
+        bar.style.width = `${progress}%`;
+      }, 50);
+
+      window.addEventListener('load', () => {
+        clearInterval(interval);
+        bar.style.width = '100%';
+        setTimeout(() => {
+          loader.style.opacity = '0';
+          loader.style.visibility = 'hidden';
+        }, 200);
+      });
+    });
+  </script>
+</body>
+</html>
+
+</body>
+</html>

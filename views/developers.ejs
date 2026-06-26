@@ -1,0 +1,236 @@
+<%- include('partials/header', { title: "Developers Credits | CHICK'N'BUN'S Patna City", description: "Meet the developers behind the CHICK'N'BUN'S weightless interactive lounge experience. Powered by Zephyr Devs." }) %>
+
+<style>
+  /* Cyber Tech Grid Background for developers page */
+  .tech-grid-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+      linear-gradient(rgba(0, 255, 102, 0.02) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 255, 102, 0.02) 1px, transparent 1px);
+    background-size: 50px 50px;
+    background-position: center center;
+    z-index: -3;
+    pointer-events: none;
+  }
+  
+  .bg-orb-green-1 {
+    width: 450px;
+    height: 450px;
+    background: radial-gradient(circle, var(--accent-green) 0%, transparent 70%);
+    top: 20%;
+    left: -100px;
+    animation: orb-float-1 24s ease-in-out infinite alternate;
+  }
+  
+  .bg-orb-green-2 {
+    width: 450px;
+    height: 450px;
+    background: radial-gradient(circle, #00b3ff 0%, transparent 70%);
+    bottom: 20%;
+    right: -100px;
+    animation: orb-float-2 28s ease-in-out infinite alternate;
+  }
+
+  .dev-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    padding: 8rem 1.5rem 4rem;
+  }
+
+  .dev-card {
+    background: rgba(10, 25, 20, 0.7);
+    border: 1px solid rgba(0, 255, 102, 0.15);
+    border-radius: 24px;
+    padding: 3rem;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 20px 50px rgba(0, 255, 102, 0.05);
+    text-align: center;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+
+  .dev-card:hover {
+    border-color: rgba(0, 255, 102, 0.4);
+    box-shadow: 0 25px 60px rgba(0, 255, 102, 0.15);
+  }
+
+  .dev-logo {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 2rem;
+    border-radius: 50%;
+    background: rgba(0, 255, 102, 0.05);
+    border: 1px solid rgba(0, 255, 102, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    box-shadow: 0 0 30px rgba(0, 255, 102, 0.1);
+    transition: var(--transition-smooth);
+  }
+
+  .dev-card:hover .dev-logo {
+    transform: scale(1.05) rotate(5deg);
+    border-color: var(--accent-green);
+    box-shadow: 0 0 40px rgba(0, 255, 102, 0.25);
+  }
+
+  .dev-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .dev-title {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.05em;
+  }
+
+  .dev-subtitle {
+    color: var(--accent-green);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-weight: 700;
+    margin-bottom: 2rem;
+  }
+
+  .dev-links-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    text-align: left;
+    margin-bottom: 2.5rem;
+  }
+
+  .dev-link-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.2rem;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: var(--transition-fast);
+  }
+
+  .dev-link-item:hover {
+    background: rgba(0, 255, 102, 0.05);
+    border-color: rgba(0, 255, 102, 0.3);
+    transform: translateX(5px);
+  }
+
+  .dev-link-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: rgba(0, 255, 102, 0.08);
+    border: 1px solid rgba(0, 255, 102, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-green);
+    flex-shrink: 0;
+  }
+
+  .dev-link-icon svg {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+  }
+
+  .dev-link-details h4 {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.15rem;
+  }
+
+  .dev-link-details a {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+
+  .dev-link-item:hover .dev-link-details a {
+    color: var(--accent-green);
+  }
+
+  .dev-tagline {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+</style>
+
+<!-- Tech Grid Background -->
+<div class="tech-grid-bg"></div>
+
+<!-- Ambient background glowing orbs -->
+<div class="bg-orb bg-orb-green-1 parallax-item" data-scroll-speed="-0.15"></div>
+<div class="bg-orb bg-orb-green-2 parallax-item" data-scroll-speed="0.15"></div>
+
+<!-- --- DEVELOPERS MAIN CONTENT --- -->
+<main>
+  <div class="dev-container">
+    <div class="dev-card glass-panel scroll-reveal reveal-scale-up">
+      <div class="dev-logo">
+        <img src="/assets/images/zephyr-logo.png" alt="Zephyr Devs brand logo">
+      </div>
+      
+      <h1 class="dev-title text-gradient-green">Zephyr Devs</h1>
+      <div class="dev-subtitle">Creative Engineering Collective</div>
+      
+      <ul class="dev-links-list">
+        <!-- Website -->
+        <li class="dev-link-item">
+          <div class="dev-link-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+          </div>
+          <div class="dev-link-details">
+            <h4>Official Website</h4>
+            <a href="https://zephyr-devs.vercel.app" target="_blank">zephyr-devs.vercel.app</a>
+          </div>
+        </li>
+        
+        <!-- Instagram -->
+        <li class="dev-link-item">
+          <div class="dev-link-icon">
+            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </div>
+          <div class="dev-link-details">
+            <h4>Instagram</h4>
+            <a href="https://instagram.com/zephyrdevs" target="_blank">@zephyrdevs</a>
+          </div>
+        </li>
+        
+        <!-- Email -->
+        <li class="dev-link-item">
+          <div class="dev-link-icon">
+            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </div>
+          <div class="dev-link-details">
+            <h4>Contact Email</h4>
+            <a href="mailto:zephyrdevsofficial@gmail.com">zephyrdevsofficial@gmail.com</a>
+          </div>
+        </li>
+      </ul>
+      
+      <p class="dev-tagline">
+        Designing immersive, lightning-fast web products with weightless animation and search engine optimization.
+      </p>
+    </div>
+  </div>
+</main>
+
+<%- include('partials/footer') %>

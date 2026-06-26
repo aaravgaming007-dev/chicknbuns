@@ -1,0 +1,378 @@
+<%- include('partials/header', { title: "Photo Gallery | CHICK'N'BUN'S Patna | Best Riverfront Cafe Vibe", description: "Take a visual tour of CHICK'N'BUN'S crispy chicken burgers, loaded pizzas, milkshakes, Peaky Blinders interior wall art, and cozy riverfront seating near Kangan Ghat." }) %>
+
+<style>
+  /* Gallery-specific layout and transitions */
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+  }
+  
+  .gallery-card {
+    border-radius: 20px;
+    aspect-ratio: 1/1;
+    position: relative;
+    cursor: pointer;
+    border: 1px solid var(--border-glass);
+    transition: var(--transition-smooth);
+  }
+  
+  .gallery-card.hidden {
+    display: none;
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  
+  .gallery-card.visible {
+    display: block;
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+  
+  .gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition-smooth);
+  }
+  
+  .gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, transparent 40%, rgba(5, 6, 9, 0.95) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1.8rem;
+    opacity: 0;
+    transition: var(--transition-smooth);
+    border-radius: 20px;
+  }
+  
+  .gallery-card:hover .gallery-overlay {
+    opacity: 1;
+  }
+  
+  .gallery-card:hover img {
+    transform: scale(1.08);
+  }
+  
+  .gallery-overlay h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.4rem;
+    color: var(--accent-gold);
+  }
+  
+  .gallery-overlay p {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.4;
+  }
+  
+  .gallery-overlay span {
+    position: absolute;
+    top: 1.2rem;
+    right: 1.2rem;
+    background: rgba(255, 170, 0, 0.15);
+    border: 1px solid var(--accent-gold);
+    color: var(--accent-gold);
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  
+  /* Modal Zoom view */
+  .modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(5, 6, 9, 0.96);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    backdrop-filter: blur(12px);
+  }
+  
+  .modal-content {
+    max-width: 90%;
+    max-height: 80vh;
+    border-radius: 16px;
+    box-shadow: 0 0 50px rgba(255, 170, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    object-fit: contain;
+  }
+  
+  .modal-caption {
+    position: absolute;
+    bottom: 2rem;
+    text-align: center;
+    max-width: 600px;
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  
+  .modal-caption h4 {
+    color: var(--accent-gold);
+    font-size: 1.4rem;
+    margin-bottom: 0.4rem;
+  }
+  
+  .modal-close {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    font-size: 2rem;
+    color: #fff;
+    cursor: pointer;
+    transition: var(--transition-fast);
+  }
+  
+  .modal-close:hover {
+    color: var(--accent-gold);
+  }
+</style>
+
+<!-- --- GALLERY HEADER --- -->
+<main>
+  <section class="menu-header-section section scroll-reveal reveal-float-up">
+    <div class="hero-tag">Photo Showcase</div>
+    <h1 class="text-gradient" style="font-size: 3rem; margin-bottom: 1rem;">Lounge & Plate Gallery</h1>
+    <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">
+      Browse through high-quality photos of our actual street food creations, scanned menus, and the atmospheric Peaky Blinders themed riverfront cafe.
+    </p>
+
+    <!-- Category Filter Tabs -->
+    <div class="menu-categories" style="margin-bottom: 3.5rem;">
+      <button class="category-tab active" data-filter="all">All Photos</button>
+      <button class="category-tab" data-filter="food">Delicious Food</button>
+      <button class="category-tab" data-filter="vibe">Cafe Vibe</button>
+      <button class="category-tab" data-filter="cards">Menu Cards</button>
+    </div>
+  </section>
+
+  <!-- --- GALLERY GRID --- -->
+  <section class="section" style="padding-top: 0;">
+    <div class="gallery-grid" id="gallery-grid">
+      <!-- Rendered dynamically by JavaScript -->
+    </div>
+  </section>
+</main>
+
+<!-- --- LIGHTBOX POPUP MODAL --- -->
+<div class="modal" id="gallery-modal" onclick="closeGalleryModal()">
+  <span class="modal-close" onclick="closeGalleryModal()">&times;</span>
+  <img class="modal-content" id="modal-img" src="" alt="Enlarged Showcase">
+  <div class="modal-caption" id="modal-caption">
+    <!-- Populated dynamically -->
+  </div>
+</div>
+
+<%- include('partials/footer') %>
+
+<!-- --- JAVASCRIPT LOGIC --- -->
+<script>
+  // 1. Photos Array (all 14 images with leading slashes for SSR path resolution)
+  const galleryItems = [
+    // Delicious Food
+    {
+      title: "Sesame Crispy Chicken Burger",
+      category: "food",
+      image: "/assets/images/chicken-burger.jpg",
+      description: "Close-up of a double breaded crispy chicken fillet burger with melted cheese and creamy dressings."
+    },
+    {
+      title: "Signature Classic Burger Banner",
+      category: "food",
+      image: "/assets/images/burger-banner.jpg",
+      description: "Flame-grilled classic chicken cheese burger advertising layout poster for the cafe."
+    },
+    {
+      title: "Loaded Cheese Stretch Slice",
+      category: "food",
+      image: "/assets/images/pizza-cheese-pull.jpg",
+      description: "Epic cheese stretch action from our fresh-from-the-oven chicken loaded cheese burst pizza."
+    },
+    {
+      title: "Tandoori Pizza Toppings prep",
+      category: "food",
+      image: "/assets/images/pizza-in-prep.jpg",
+      description: "Fresh pizza base loaded with sliced bell peppers, tandoori chicken chunks, sweet corn, and olives."
+    },
+    {
+      title: "Crispy Chili Chicken Bytes",
+      category: "food",
+      image: "/assets/images/chili-chicken-snacks.jpg",
+      description: "Freshly tossed chili chicken snacks garnished with capsicum and fresh coriander served with forks."
+    },
+    {
+      title: "Chocolate Fudge Lava Brownie Cup",
+      category: "food",
+      image: "/assets/images/chocolate-brownie.jpg",
+      description: "Warm overflowing chocolate brownie lava cake loaded with sweet chocolate chips and syrup."
+    },
+    
+    // Cafe Vibe
+    {
+      title: "Neon Circular Sign Brick Wall",
+      category: "vibe",
+      image: "/assets/images/interior-sign.png",
+      description: "Interior brick wall booth seating featuring our glowing neon round brand logo."
+    },
+    {
+      title: "Peaky Blinders Theme Wall Frames",
+      category: "vibe",
+      image: "/assets/images/interior-peaky.jpg",
+      description: "Indoor decor highlighting Peaky Blinders themed picture frames, shelvings, and light logs."
+    },
+    {
+      title: "Storefront Seating Setup",
+      category: "vibe",
+      image: "/assets/images/storefront.jpg",
+      description: "Cafe exterior showing our warm lighted sign board, tall planters, outside tables, and stools."
+    },
+    {
+      title: "Front Glass Door Entrance",
+      category: "vibe",
+      image: "/assets/images/storefront-close.jpg",
+      description: "Storefront entrance view showing cozy stools and custom hand-drawn character murals on the walls."
+    },
+
+    // Menu Cards
+    {
+      title: "Chinese & Rolls Scanned Menu",
+      category: "cards",
+      image: "/assets/images/menu-page-1.png",
+      description: "Printed menu page 1 covering Chilli chicken, drums of heaven, egg rolls, and Chinese noodles."
+    },
+    {
+      title: "Snacks & Pasta Scanned Menu",
+      category: "cards",
+      image: "/assets/images/menu-page-2.png",
+      description: "Printed menu page 2 listing French fries, white and red sauce pastas, and chicken Zinger rolls."
+    },
+    {
+      title: "Beverages & Shakes Scanned Menu",
+      category: "cards",
+      image: "/assets/images/menu-page-3.png",
+      description: "Printed menu page 3 showing chocolate shakes, virgin mojitos, cappuccino, and cold coffee options."
+    },
+    {
+      title: "Momos & Sandwich Scanned Menu",
+      category: "cards",
+      image: "/assets/images/menu-page-4.png",
+      description: "Printed menu page 4 detailing veg/paneer momos, crispy chicken wraps, and butter Maggi."
+    }
+  ];
+
+  // 2. Render Cards Dynamically
+  const grid = document.getElementById('gallery-grid');
+  
+  function renderGallery() {
+    grid.innerHTML = galleryItems.map((item, idx) => {
+      return `
+        <div class="gallery-card tilt-card visible scroll-reveal reveal-float-up" data-item-filter="${item.category}" onclick="openGalleryModal(${idx})" style="transition-delay: ${(idx % 3) * 0.1}s;">
+          <div class="gallery-image-frame" style="width: 100%; height: 100%; border-radius: 20px; overflow: hidden; position: relative;">
+            <img src="${item.image}" alt="${item.title}" style="width: 100%; height: 100%; object-fit: cover; transition: var(--transition-smooth);">
+          </div>
+          <div class="gallery-overlay tilt-3d-layer-lg">
+            <span class="tilt-3d-layer">${item.category}</span>
+            <h3 class="tilt-3d-layer">${item.title}</h3>
+            <p class="tilt-3d-layer">${item.description}</p>
+          </div>
+        </div>
+      `;
+    }).join('');
+    
+    // Observe dynamically rendered cards for scroll reveal
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.05,
+      rootMargin: '0px 0px -50px 0px'
+    });
+    document.querySelectorAll('#gallery-grid .scroll-reveal').forEach(el => revealObserver.observe(el));
+
+    // Init Card tilts
+    initializeTilt();
+  }
+
+  // 3. Filter Tabs
+  document.querySelectorAll('.category-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelector('.category-tab.active').classList.remove('active');
+      tab.classList.add('active');
+      
+      const filter = tab.getAttribute('data-filter');
+      const cards = document.querySelectorAll('.gallery-card');
+      
+      cards.forEach(card => {
+        const cardCategory = card.getAttribute('data-item-filter');
+        if (filter === 'all' || cardCategory === filter) {
+          card.classList.remove('hidden');
+          card.classList.add('visible');
+        } else {
+          card.classList.remove('visible');
+          card.classList.add('hidden');
+        }
+      });
+    });
+  });
+
+  // Lightbox modal logic
+  function openGalleryModal(idx) {
+    const modal = document.getElementById('gallery-modal');
+    const modalImg = document.getElementById('modal-img');
+    const modalCaption = document.getElementById('modal-caption');
+    const item = galleryItems[idx];
+    
+    modal.style.display = 'flex';
+    modalImg.src = item.image;
+    modalCaption.innerHTML = `
+      <h4>${item.title}</h4>
+      <p>${item.description}</p>
+    `;
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeGalleryModal() {
+    const modal = document.getElementById('gallery-modal');
+    modal.style.display = 'none';
+    document.body.style.overflow = 'auto';
+  }
+
+  // Helper: Initialize Tilt
+  function initializeTilt() {
+    const tiltCards = document.querySelectorAll('.tilt-card');
+    tiltCards.forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        if (window.matchMedia('(hover: none)').matches) return;
+        const cardRect = card.getBoundingClientRect();
+        const x = (e.clientX - cardRect.left) / cardRect.width - 0.5;
+        const y = (e.clientY - cardRect.top) / cardRect.height - 0.5;
+        card.style.transform = `perspective(1000px) rotateX(${(y * -15).toFixed(2)}deg) rotateY(${(x * 15).toFixed(2)}deg) translateY(-8px) scale3d(1.02, 1.02, 1.02)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0) scale3d(1, 1, 1)';
+      });
+    });
+  }
+
+  // Run on load
+  window.addEventListener('DOMContentLoaded', renderGallery);
+</script>

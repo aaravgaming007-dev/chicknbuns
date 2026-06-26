@@ -1,0 +1,2536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Admin Panel | CHICK&#39;N&#39;BUN&#39;S</title>
+  <meta name="description" content="Manage CHICK&#39;N&#39;BUN&#39;S menu items. Add and remove items securely.">
+  <meta name="keywords" content="best restaurant in patna, top chicken burgers in patna city, best riverfront cafe near kangan ghat, loaded cheese burst pizza patna, patna cafes, street food patna, restaurants in patna, kangan ghat lounge">
+  
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:title" content="CHICK'N'BUN'S Patna | Best Riverfront Cafe">
+  <meta property="og:description" content="Indulge in crispy burgers, cheese pull pizzas, and thick milkshakes on the banks of Ganga at Patna's best riverfront lounge.">
+  <meta property="og:type" content="website">
+  
+  <!-- CSS Stylesheet & Brand Favicon -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+
+  <!-- LocalBusiness Schema (SEO Structured Data) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "CHICK'N'BUN'S",
+    "image": "https://zephyr-devs.vercel.app/logo.png",
+    "@id": "https://zephyr-devs.vercel.app/#restaurant",
+    "url": "https://zephyr-devs.vercel.app",
+    "telephone": "+919801351304",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Near Kangan Ghat, Banks of Ganga River, Patna City",
+      "addressLocality": "Patna",
+      "addressRegion": "Bihar",
+      "postalCode": "800008",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 25.602640,
+      "longitude": 85.217387
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "23:00"
+    },
+    "servesCuisine": [
+      "Chicken Burgers",
+      "Pizzas",
+      "Beverages",
+      "Snacks"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- --- Page Loading Screen --- -->
+  <div id="page-loader" class="glass-panel" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: var(--bg-darker); z-index: 9999; display: flex; flex-direction: column; justify-content: center; align-items: center; transition: opacity 0.5s ease, visibility 0.5s ease; backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);">
+    <div style="text-align: center;">
+      <!-- Glowing Logo Icon Animation -->
+      <div class="logo-icon animate-float-slow" style="width: 130px; height: 130px; margin: 0 auto 2rem; font-size: 2rem; border-radius: 50%; background: linear-gradient(135deg, var(--accent-neon), var(--accent-gold)); display: flex; align-items: center; justify-content: center; box-shadow: 0 0 50px rgba(255, 170, 0, 0.55); border: 2px solid rgba(255,255,255,0.15); padding: 6px;">
+        <img src="assets/images/logo.png" alt="CHICK'N'BUN'S Logo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%; background: white;">
+      </div>
+      <h2 class="text-gradient" style="font-size: 2.2rem; letter-spacing: 0.1em; margin-bottom: 0.8rem; font-weight: 800; text-transform: uppercase;">CHICK'N'BUN'S</h2>
+      <p style="color: var(--text-secondary); font-size: 0.85rem; letter-spacing: 0.2em; text-transform: uppercase;">Entering the Lounge...</p>
+      
+      <!-- Liquid Glass Progress Bar -->
+      <div style="width: 200px; height: 4px; background: rgba(255,255,255,0.05); border-radius: 10px; margin: 1.5rem auto 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.05);">
+        <div id="loader-bar" style="width: 0%; height: 100%; background: linear-gradient(90deg, var(--accent-neon), var(--accent-gold)); border-radius: 10px; transition: width 0.1s ease; box-shadow: 0 0 10px var(--accent-gold);"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Immersive Live Background Canvas -->
+  <canvas id="live-bg"></canvas>
+
+  <!-- Ambient background glowing orbs -->
+  <div class="bg-orb bg-orb-1 parallax-item" data-scroll-speed="-0.12"></div>
+  <div class="bg-orb bg-orb-2 parallax-item" data-scroll-speed="0.12"></div>
+
+  <!-- --- HEADER / NAVIGATION --- -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon" style="padding: 2px;">
+          <img src="assets/images/logo.png" alt="CHICK'N'BUN'S Logo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%; background: white;">
+        </div>
+        CHICK'N'BUN'S
+      </a>
+      
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="menu.html" class="nav-link">Menu</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="contact.html" class="nav-link">Location</a></li>
+        <li><a href="support.html" class="nav-link">Support</a></li>
+        <li><a href="tel:+919801351304" class="cta-nav">Call to Order</a></li>
+      </ul>
+    </div>
+  </header>
+
+
+<style>
+  .admin-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 6rem;
+  }
+  
+  .admin-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 3rem;
+    margin-top: 2rem;
+  }
+  
+  @media (max-width: 968px) {
+    .admin-grid {
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+  }
+  
+  .auth-section {
+    max-width: 500px;
+    margin: 0 auto 3rem;
+    text-align: center;
+    padding: 2rem;
+  }
+  
+  .admin-title {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .form-card {
+    padding: 2.5rem;
+    border-radius: 20px;
+  }
+  
+  .items-list-card {
+    padding: 2.5rem;
+    border-radius: 20px;
+    height: 700px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .items-list-wrapper {
+    overflow-y: auto;
+    flex: 1;
+    margin-top: 1.5rem;
+    padding-right: 0.5rem;
+  }
+  
+  /* Custom scrollbar for items list wrapper */
+  .items-list-wrapper::-webkit-scrollbar {
+    width: 6px;
+  }
+  .items-list-wrapper::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.02);
+  }
+  .items-list-wrapper::-webkit-scrollbar-thumb {
+    background: rgba(255, 170, 0, 0.2);
+    border-radius: 3px;
+  }
+  
+  .admin-item-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    transition: var(--transition-fast);
+  }
+  
+  .admin-item-row:hover {
+    background: rgba(255, 255, 255, 0.02);
+  }
+  
+  .admin-item-info h4 {
+    font-size: 0.95rem;
+    margin-bottom: 0.2rem;
+    color: var(--text-primary);
+  }
+  
+  .admin-item-info p {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+  }
+  
+  .edit-btn {
+    background: rgba(255, 170, 0, 0.15) !important;
+    border: 1px solid rgba(255, 170, 0, 0.3) !important;
+    color: #ffaa00 !important;
+    padding: 0.4rem 1rem !important;
+    font-size: 0.8rem !important;
+    border-radius: 6px !important;
+    cursor: pointer;
+    font-weight: 700;
+    transition: var(--transition-fast);
+  }
+  
+  .edit-btn:hover {
+    background: #ffaa00 !important;
+    color: #000 !important;
+    box-shadow: 0 0 15px rgba(255, 170, 0, 0.4);
+  }
+
+  .delete-btn {
+    background: rgba(239, 68, 68, 0.15) !important;
+    border: 1px solid rgba(239, 68, 68, 0.3) !important;
+    color: #ef4444 !important;
+    padding: 0.4rem 1rem !important;
+    font-size: 0.8rem !important;
+    border-radius: 6px !important;
+    cursor: pointer;
+    font-weight: 700;
+    transition: var(--transition-fast);
+  }
+  
+  .delete-btn:hover {
+    background: #ef4444 !important;
+    color: #fff !important;
+    box-shadow: 0 0 15px rgba(239, 68, 68, 0.4);
+  }
+  
+  .admin-message {
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    display: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-align: center;
+  }
+  
+  .msg-success {
+    background: rgba(16, 185, 129, 0.15);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    color: #10b981;
+  }
+  
+  .msg-error {
+    background: rgba(239, 68, 68, 0.15);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    color: #ef4444;
+  }
+  
+  .search-input {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+  
+  /* Bestseller checkbox styling */
+  .checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    cursor: pointer;
+    margin-top: 0.5rem;
+  }
+  
+  .checkbox-group input {
+    width: auto;
+    cursor: pointer;
+  }
+</style>
+
+<main class="admin-container scroll-reveal reveal-float-up">
+  
+  <section style="text-align: center; margin-bottom: 3rem;">
+    <div class="hero-tag">Management Portal</div>
+    <h1 class="admin-title text-gradient">Lounge Admin Panel</h1>
+    <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">
+      Add or remove menu items from the interactive digital menu. Updates sync to the web server immediately.
+    </p>
+  </section>
+
+  <!-- Global Password Check Card -->
+  <div class="auth-section glass-panel">
+    <h3 style="margin-bottom: 1rem; font-size: 1.1rem; letter-spacing: 0.05em;">Enter Authorization Password</h3>
+    <input type="password" id="admin-pass" class="form-input" placeholder="••••••••" style="text-align: center; font-size: 1.2rem; max-width: 320px;" value="">
+    <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.6rem;">Required for adding or removing items</p>
+  </div>
+
+  <div class="admin-grid">
+    <!-- Left Panel: Add New Item Form -->
+    <div class="form-card glass-panel">
+      <h3 id="form-title" style="margin-bottom: 1.5rem; font-size: 1.2rem;">Add New Menu Item</h3>
+      
+      <div class="admin-message" id="add-msg"></div>
+      
+      <form id="add-item-form">
+        <input type="hidden" id="old-item-name" value="">
+        <div class="form-group">
+          <label for="item-name">Item Name</label>
+          <input type="text" id="item-name" class="form-input" placeholder="e.g. Tandoori Chicken Wings" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="item-price">Price (Include Rupee Symbol)</label>
+          <input type="text" id="item-price" class="form-input" placeholder="e.g. ₹149" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="item-category">Menu Category</label>
+          <select id="item-category" class="form-input" style="background-color: var(--bg-darker); color: var(--text-primary); border: 1px solid var(--border-glass);" required>
+            <option value="burgers-pizzas">Burgers & Pizzas</option>
+            <option value="rolls-wraps">Rolls & Wraps</option>
+            <option value="momos-sandwiches">Momos & Sandwiches</option>
+            <option value="maggi-noodles">Maggi & Noodles</option>
+            <option value="beverages-desserts">Beverages & Shakes</option>
+          </select>
+        </div>
+        
+        <div class="form-group">
+          <label for="item-badge">Dietary Badge</label>
+          <select id="item-badge" class="form-input" style="background-color: var(--bg-darker); color: var(--text-primary); border: 1px solid var(--border-glass);" required>
+            <option value="Veg">Veg (Green)</option>
+            <option value="Non-Veg">Non-Veg (Red)</option>
+          </select>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <input type="checkbox" id="item-bestseller">
+          <label for="item-bestseller" style="margin-bottom: 0;">Mark as Bestseller ★</label>
+        </div>
+        
+        <div class="form-group">
+          <label for="item-desc">Item Description</label>
+          <textarea id="item-desc" class="form-input" placeholder="Brief description of ingredients or quantity..." style="min-height: 80px;" required></textarea>
+        </div>
+        
+        <button type="submit" id="submit-btn" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Add Item to Menu</button>
+        <button type="button" id="cancel-edit-btn" class="btn" style="width: 100%; margin-top: 0.5rem; display: none; background: rgba(255, 255, 255, 0.05); color: var(--text-secondary); border: 1px solid var(--border-glass);">Cancel Edit</button>
+      </form>
+    </div>
+
+    <!-- Right Panel: Remove Items Panel -->
+    <div class="items-list-card glass-panel">
+      <h3 style="font-size: 1.2rem;">Remove Existing Items</h3>
+      <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1rem;">Delete items from the live database. Scroll to explore or search below.</p>
+      
+      <input type="text" id="item-search" class="form-input search-input" placeholder="Search items by name...">
+      
+      <div class="admin-message" id="del-msg"></div>
+
+      <div class="items-list-wrapper" id="admin-items-container">
+        
+          
+            <div class="admin-item-row" data-name="classic chicken cheese burger">
+              <div class="admin-item-info">
+                <h4>Classic Chicken Cheese Burger</h4>
+                <p>₹109 | burgers-pizzas | Non-Veg ★</p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Classic Chicken Cheese Burger"
+                        data-item-price="₹109"
+                        data-item-category="burgers-pizzas"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="true"
+                        data-item-desc="Flame-grilled chicken patty loaded with cheese slices, rich mayonnaise, and chilli sauces."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Classic Chicken Cheese Burger')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chicken loaded pizza">
+              <div class="admin-item-info">
+                <h4>Chicken Loaded Pizza</h4>
+                <p>₹199 | burgers-pizzas | Non-Veg ★</p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chicken Loaded Pizza"
+                        data-item-price="₹199"
+                        data-item-category="burgers-pizzas"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="true"
+                        data-item-desc="Cheese burst pizza loaded with chicken chunks, red onion slices, green bell peppers, and jalapeños."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chicken Loaded Pizza')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="double cheese margherita pizza">
+              <div class="admin-item-info">
+                <h4>Double Cheese Margherita Pizza</h4>
+                <p>₹149 | burgers-pizzas | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Double Cheese Margherita Pizza"
+                        data-item-price="₹149"
+                        data-item-category="burgers-pizzas"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Freshly baked flat pizza topped with extra mozzarella and classic Italian herbs."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Double Cheese Margherita Pizza')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="veg paneer supreme pizza">
+              <div class="admin-item-info">
+                <h4>Veg Paneer Supreme Pizza</h4>
+                <p>₹179 | burgers-pizzas | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Veg Paneer Supreme Pizza"
+                        data-item-price="₹179"
+                        data-item-category="burgers-pizzas"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Diced paneer cubes, sweet corn, capsicum, and onions baked with rich garlic butter."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Veg Paneer Supreme Pizza')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chilli chicken">
+              <div class="admin-item-info">
+                <h4>Chilli Chicken</h4>
+                <p>₹149 | maggi-noodles | Non-Veg ★</p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chilli Chicken"
+                        data-item-price="₹149"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="true"
+                        data-item-desc="6 Pcs. Crispy chicken cubes tossed with onions, bell peppers, and spicy soy-chilli glaze."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chilli Chicken')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chicken drums of heaven">
+              <div class="admin-item-info">
+                <h4>Chicken Drums Of Heaven</h4>
+                <p>₹199 | maggi-noodles | Non-Veg ★</p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chicken Drums Of Heaven"
+                        data-item-price="₹199"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="true"
+                        data-item-desc="6 Pcs. Crispy chicken lollipops glazed in sweet and spicy Schezwan sauce."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chicken Drums Of Heaven')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chicken 65">
+              <div class="admin-item-info">
+                <h4>Chicken 65</h4>
+                <p>₹149 | maggi-noodles | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chicken 65"
+                        data-item-price="₹149"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="6 Pcs. Deep-fried spicy chicken bites tempered with curry leaves and green chillies."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chicken 65')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chilli mushroom">
+              <div class="admin-item-info">
+                <h4>Chilli Mushroom</h4>
+                <p>₹149 | maggi-noodles | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chilli Mushroom"
+                        data-item-price="₹149"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="6 Pcs. Fresh button mushrooms sautéed in a tangy Indo-Chinese chilli gravy."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chilli Mushroom')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chilli paneer">
+              <div class="admin-item-info">
+                <h4>Chilli Paneer</h4>
+                <p>₹149 | maggi-noodles | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chilli Paneer"
+                        data-item-price="₹149"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="6 Pcs. Golden paneer cubes tossed in a spicy soy sauce with spring onions."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chilli Paneer')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chicken noodles (half)">
+              <div class="admin-item-info">
+                <h4>Chicken Noodles (Half)</h4>
+                <p>₹70 | maggi-noodles | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chicken Noodles (Half)"
+                        data-item-price="₹70"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Half portion stir-fried Hakka noodles cooked with eggs, chicken strips, and soy sauce."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chicken Noodles (Half)')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chicken noodles (full)">
+              <div class="admin-item-info">
+                <h4>Chicken Noodles (Full)</h4>
+                <p>₹129 | maggi-noodles | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chicken Noodles (Full)"
+                        data-item-price="₹129"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Full portion stir-fried Hakka noodles cooked with eggs, chicken strips, and soy sauce."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chicken Noodles (Full)')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chicken &amp; egg noodles (half)">
+              <div class="admin-item-info">
+                <h4>Chicken &amp; Egg Noodles (Half)</h4>
+                <p>₹75 | maggi-noodles | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chicken &amp; Egg Noodles (Half)"
+                        data-item-price="₹75"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Half portion noodles tossed with egg scramble, seasoned chicken bits, and spices."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chicken &amp; Egg Noodles (Half)')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chicken &amp; egg noodles (full)">
+              <div class="admin-item-info">
+                <h4>Chicken &amp; Egg Noodles (Full)</h4>
+                <p>₹139 | maggi-noodles | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chicken &amp; Egg Noodles (Full)"
+                        data-item-price="₹139"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Full portion noodles tossed with egg scramble, seasoned chicken bits, and spices."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chicken &amp; Egg Noodles (Full)')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chicken schzewan noodles (half)">
+              <div class="admin-item-info">
+                <h4>Chicken Schzewan Noodles (Half)</h4>
+                <p>₹80 | maggi-noodles | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chicken Schzewan Noodles (Half)"
+                        data-item-price="₹80"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Half portion spicy stir-fried Chinese noodles cooked with chicken and Schezwan glaze."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chicken Schzewan Noodles (Half)')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chicken schzewan noodles (full)">
+              <div class="admin-item-info">
+                <h4>Chicken Schzewan Noodles (Full)</h4>
+                <p>₹149 | maggi-noodles | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chicken Schzewan Noodles (Full)"
+                        data-item-price="₹149"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Full portion spicy stir-fried Chinese noodles cooked with chicken and Schezwan glaze."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chicken Schzewan Noodles (Full)')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="egg noodles (half)">
+              <div class="admin-item-info">
+                <h4>Egg Noodles (Half)</h4>
+                <p>₹60 | maggi-noodles | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Egg Noodles (Half)"
+                        data-item-price="₹60"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Half portion stir-fried noodles loaded with egg scramble and mixed vegetables."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Egg Noodles (Half)')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="egg noodles (full)">
+              <div class="admin-item-info">
+                <h4>Egg Noodles (Full)</h4>
+                <p>₹109 | maggi-noodles | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Egg Noodles (Full)"
+                        data-item-price="₹109"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Full portion stir-fried noodles loaded with egg scramble and mixed vegetables."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Egg Noodles (Full)')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="veg noodles (half)">
+              <div class="admin-item-info">
+                <h4>Veg Noodles (Half)</h4>
+                <p>₹50 | maggi-noodles | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Veg Noodles (Half)"
+                        data-item-price="₹50"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Half portion classic Indo-Chinese wok-tossed noodles with shredded vegetables."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Veg Noodles (Half)')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="veg noodles (full)">
+              <div class="admin-item-info">
+                <h4>Veg Noodles (Full)</h4>
+                <p>₹100 | maggi-noodles | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Veg Noodles (Full)"
+                        data-item-price="₹100"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Full portion classic Indo-Chinese wok-tossed noodles with shredded vegetables."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Veg Noodles (Full)')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="veg schzewan noodles (half)">
+              <div class="admin-item-info">
+                <h4>Veg Schzewan Noodles (Half)</h4>
+                <p>₹60 | maggi-noodles | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Veg Schzewan Noodles (Half)"
+                        data-item-price="₹60"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Half portion fiery wok-tossed noodles glazed with hot Schezwan chilli paste."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Veg Schzewan Noodles (Half)')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="veg schzewan noodles (full)">
+              <div class="admin-item-info">
+                <h4>Veg Schzewan Noodles (Full)</h4>
+                <p>₹119 | maggi-noodles | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Veg Schzewan Noodles (Full)"
+                        data-item-price="₹119"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Full portion fiery wok-tossed noodles glazed with hot Schezwan chilli paste."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Veg Schzewan Noodles (Full)')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="paneer noodles (half)">
+              <div class="admin-item-info">
+                <h4>Paneer Noodles (Half)</h4>
+                <p>₹75 | maggi-noodles | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Paneer Noodles (Half)"
+                        data-item-price="₹75"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Half portion stir-fried noodles tossed with golden paneer cubes and soy sauce."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Paneer Noodles (Half)')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="paneer noodles (full)">
+              <div class="admin-item-info">
+                <h4>Paneer Noodles (Full)</h4>
+                <p>₹129 | maggi-noodles | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Paneer Noodles (Full)"
+                        data-item-price="₹129"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Full portion stir-fried noodles tossed with golden paneer cubes and soy sauce."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Paneer Noodles (Full)')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="paneer schzewan noodles (half)">
+              <div class="admin-item-info">
+                <h4>Paneer Schzewan Noodles (Half)</h4>
+                <p>₹80 | maggi-noodles | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Paneer Schzewan Noodles (Half)"
+                        data-item-price="₹80"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Half portion spicy noodles cooked with soft paneer cubes and hot Schezwan sauce."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Paneer Schzewan Noodles (Half)')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="paneer schzewan noodles (full)">
+              <div class="admin-item-info">
+                <h4>Paneer Schzewan Noodles (Full)</h4>
+                <p>₹139 | maggi-noodles | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Paneer Schzewan Noodles (Full)"
+                        data-item-price="₹139"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Full portion spicy noodles cooked with soft paneer cubes and hot Schezwan sauce."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Paneer Schzewan Noodles (Full)')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="white sauce chicken pasta">
+              <div class="admin-item-info">
+                <h4>White Sauce Chicken Pasta</h4>
+                <p>₹129 | maggi-noodles | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="White Sauce Chicken Pasta"
+                        data-item-price="₹129"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Tender penne pasta and juicy chicken chunks cooked in a rich, creamy white cheese sauce."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('White Sauce Chicken Pasta')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="red sauce chicken pasta">
+              <div class="admin-item-info">
+                <h4>Red Sauce Chicken Pasta</h4>
+                <p>₹129 | maggi-noodles | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Red Sauce Chicken Pasta"
+                        data-item-price="₹129"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Penne pasta and chicken tossed in a spicy, slow-simmered tomato basil marinara sauce."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Red Sauce Chicken Pasta')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="white sauce pasta">
+              <div class="admin-item-info">
+                <h4>White Sauce Pasta</h4>
+                <p>₹119 | maggi-noodles | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="White Sauce Pasta"
+                        data-item-price="₹119"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Fresh penne pasta tossed in a velvety, buttery cream sauce infused with Italian herbs."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('White Sauce Pasta')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="red sauce pasta">
+              <div class="admin-item-info">
+                <h4>Red Sauce Pasta</h4>
+                <p>₹119 | maggi-noodles | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Red Sauce Pasta"
+                        data-item-price="₹119"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Penne pasta tossed in a robust, tangy, and spicy Italian tomato herb sauce."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Red Sauce Pasta')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="egg roll">
+              <div class="admin-item-info">
+                <h4>Egg Roll</h4>
+                <p>₹55 | rolls-wraps | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Egg Roll"
+                        data-item-price="₹55"
+                        data-item-category="rolls-wraps"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Golden paratha wrap layered with a fried egg, fresh onions, and lime."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Egg Roll')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="double egg roll">
+              <div class="admin-item-info">
+                <h4>Double Egg Roll</h4>
+                <p>₹65 | rolls-wraps | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Double Egg Roll"
+                        data-item-price="₹65"
+                        data-item-category="rolls-wraps"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Flaky flatbread roll stuffed with two fried eggs, onions, and tangy sauce."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Double Egg Roll')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chicken egg roll">
+              <div class="admin-item-info">
+                <h4>Chicken Egg Roll</h4>
+                <p>₹80 | rolls-wraps | Non-Veg ★</p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chicken Egg Roll"
+                        data-item-price="₹80"
+                        data-item-category="rolls-wraps"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="true"
+                        data-item-desc="Roll packed with tender spiced chicken, egg layer, onions, and house sauces."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chicken Egg Roll')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="double egg chicken roll">
+              <div class="admin-item-info">
+                <h4>Double Egg Chicken Roll</h4>
+                <p>₹100 | rolls-wraps | Non-Veg ★</p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Double Egg Chicken Roll"
+                        data-item-price="₹100"
+                        data-item-category="rolls-wraps"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="true"
+                        data-item-desc="Double egg layer paratha filled with seasoned crispy chicken chunks."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Double Egg Chicken Roll')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="paneer egg roll">
+              <div class="admin-item-info">
+                <h4>Paneer Egg Roll</h4>
+                <p>₹80 | rolls-wraps | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Paneer Egg Roll"
+                        data-item-price="₹80"
+                        data-item-category="rolls-wraps"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Flatbread roll wrapped with marinated paneer, egg layer, and spices."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Paneer Egg Roll')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="paneer roll">
+              <div class="admin-item-info">
+                <h4>Paneer Roll</h4>
+                <p>₹75 | rolls-wraps | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Paneer Roll"
+                        data-item-price="₹75"
+                        data-item-category="rolls-wraps"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Wok-tossed paneer cubes rolled with onions, spices, and mint chutney."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Paneer Roll')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="veg roll">
+              <div class="admin-item-info">
+                <h4>Veg Roll</h4>
+                <p>₹50 | rolls-wraps | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Veg Roll"
+                        data-item-price="₹50"
+                        data-item-category="rolls-wraps"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Wok-tossed seasoned vegetables inside a soft, flaky paratha wrap."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Veg Roll')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="thai spicy chicken roll">
+              <div class="admin-item-info">
+                <h4>Thai Spicy Chicken Roll</h4>
+                <p>₹119 | rolls-wraps | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Thai Spicy Chicken Roll"
+                        data-item-price="₹119"
+                        data-item-category="rolls-wraps"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Zinger roll packed with crispy chicken strips and sweet-hot Thai sauce."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Thai Spicy Chicken Roll')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="indian tandoori chicken roll">
+              <div class="admin-item-info">
+                <h4>Indian Tandoori Chicken Roll</h4>
+                <p>₹119 | rolls-wraps | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Indian Tandoori Chicken Roll"
+                        data-item-price="₹119"
+                        data-item-category="rolls-wraps"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Roll loaded with chicken tikka chunks and rich tandoori mayonnaise glaze."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Indian Tandoori Chicken Roll')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="classic chicken roll">
+              <div class="admin-item-info">
+                <h4>Classic Chicken Roll</h4>
+                <p>₹109 | rolls-wraps | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Classic Chicken Roll"
+                        data-item-price="₹109"
+                        data-item-category="rolls-wraps"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Traditional spiced chicken roll wraps with fresh onion slices and lime."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Classic Chicken Roll')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="double chicken roll">
+              <div class="admin-item-info">
+                <h4>Double Chicken Roll</h4>
+                <p>₹149 | rolls-wraps | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Double Chicken Roll"
+                        data-item-price="₹149"
+                        data-item-category="rolls-wraps"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Extra-loaded roll packed with double portion of seasoned chicken chunks."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Double Chicken Roll')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="indian spicy veg roll">
+              <div class="admin-item-info">
+                <h4>Indian Spicy Veg Roll</h4>
+                <p>₹99 | rolls-wraps | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Indian Spicy Veg Roll"
+                        data-item-price="₹99"
+                        data-item-category="rolls-wraps"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Wrap loaded with spiced mixed veg fingers and spicy mint chutney."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Indian Spicy Veg Roll')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="tandoori veg roll">
+              <div class="admin-item-info">
+                <h4>Tandoori Veg Roll</h4>
+                <p>₹109 | rolls-wraps | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Tandoori Veg Roll"
+                        data-item-price="₹109"
+                        data-item-category="rolls-wraps"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Roll filled with mixed vegetables glazed with rich tandoori mayo sauce."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Tandoori Veg Roll')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="classic paneer roll">
+              <div class="admin-item-info">
+                <h4>Classic Paneer Roll</h4>
+                <p>₹119 | rolls-wraps | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Classic Paneer Roll"
+                        data-item-price="₹119"
+                        data-item-category="rolls-wraps"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Flaky paratha loaded with tandoori paneer slices and spices."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Classic Paneer Roll')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="crispy chicken wrap">
+              <div class="admin-item-info">
+                <h4>Crispy Chicken Wrap</h4>
+                <p>₹129 | rolls-wraps | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Crispy Chicken Wrap"
+                        data-item-price="₹129"
+                        data-item-category="rolls-wraps"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Crispy chicken strips, shredded lettuce, and rich garlic butter wraps."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Crispy Chicken Wrap')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="italian chicken wrap">
+              <div class="admin-item-info">
+                <h4>Italian Chicken Wrap</h4>
+                <p>₹139 | rolls-wraps | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Italian Chicken Wrap"
+                        data-item-price="₹139"
+                        data-item-category="rolls-wraps"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Wrap loaded with chicken popcorn, tomatoes, olives, and pizza-herb mayo."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Italian Chicken Wrap')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="spicy paneer wrap">
+              <div class="admin-item-info">
+                <h4>Spicy Paneer Wrap</h4>
+                <p>₹129 | rolls-wraps | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Spicy Paneer Wrap"
+                        data-item-price="₹129"
+                        data-item-category="rolls-wraps"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Soft paneer cubes tossed in tandoori spices and wrapped with fresh onions."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Spicy Paneer Wrap')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="crispy vegi wrap">
+              <div class="admin-item-info">
+                <h4>Crispy Vegi Wrap</h4>
+                <p>₹119 | rolls-wraps | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Crispy Vegi Wrap"
+                        data-item-price="₹119"
+                        data-item-category="rolls-wraps"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Crispy potato-veg patty, fresh shredded lettuce, onions, and garlic mayo."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Crispy Vegi Wrap')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chicken steamed momo">
+              <div class="admin-item-info">
+                <h4>Chicken Steamed Momo</h4>
+                <p>₹99 | momos-sandwiches | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chicken Steamed Momo"
+                        data-item-price="₹99"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="8 Pcs. Freshly steamed momos packed with minced chicken and green onion spices."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chicken Steamed Momo')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chicken fried momo">
+              <div class="admin-item-info">
+                <h4>Chicken Fried Momo</h4>
+                <p>₹109 | momos-sandwiches | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chicken Fried Momo"
+                        data-item-price="₹109"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="8 Pcs. Crispy deep-fried chicken momos served with hot garlic-chilli chutney."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chicken Fried Momo')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chicken crispy momo">
+              <div class="admin-item-info">
+                <h4>Chicken Crispy Momo</h4>
+                <p>₹129 | momos-sandwiches | Non-Veg ★</p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chicken Crispy Momo"
+                        data-item-price="₹129"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="true"
+                        data-item-desc="8 Pcs. Crispy breaded chicken momos served with spicy Schezwan dip."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chicken Crispy Momo')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="veg steamed momo">
+              <div class="admin-item-info">
+                <h4>Veg Steamed Momo</h4>
+                <p>₹70 | momos-sandwiches | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Veg Steamed Momo"
+                        data-item-price="₹70"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="8 Pcs. Soft steamed wheat momos filled with fresh minced garden vegetables."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Veg Steamed Momo')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="veg fried momo">
+              <div class="admin-item-info">
+                <h4>Veg Fried Momo</h4>
+                <p>₹80 | momos-sandwiches | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Veg Fried Momo"
+                        data-item-price="₹80"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="8 Pcs. Deep-fried vegetable momos served with signature dip."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Veg Fried Momo')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="veg crispy momo">
+              <div class="admin-item-info">
+                <h4>Veg Crispy Momo</h4>
+                <p>₹99 | momos-sandwiches | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Veg Crispy Momo"
+                        data-item-price="₹99"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="8 Pcs. Double-crusted crispy fried vegetable momos."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Veg Crispy Momo')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="paneer steamed momo">
+              <div class="admin-item-info">
+                <h4>Paneer Steamed Momo</h4>
+                <p>₹80 | momos-sandwiches | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Paneer Steamed Momo"
+                        data-item-price="₹80"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="8 Pcs. Steamed wheat momos filled with fresh minced paneer and herbs."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Paneer Steamed Momo')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="paneer fried momo">
+              <div class="admin-item-info">
+                <h4>Paneer Fried Momo</h4>
+                <p>₹90 | momos-sandwiches | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Paneer Fried Momo"
+                        data-item-price="₹90"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="8 Pcs. Golden-fried paneer momos served with schezwan dip."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Paneer Fried Momo')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="paneer crispy momo">
+              <div class="admin-item-info">
+                <h4>Paneer Crispy Momo</h4>
+                <p>₹129 | momos-sandwiches | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Paneer Crispy Momo"
+                        data-item-price="₹129"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="8 Pcs. Paneer filled momos deep-fried with crispy batter crumbs."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Paneer Crispy Momo')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chicken grill sandwich">
+              <div class="admin-item-info">
+                <h4>Chicken Grill Sandwich</h4>
+                <p>₹109 | momos-sandwiches | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chicken Grill Sandwich"
+                        data-item-price="₹109"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Toasted sandwich stuffed with shredded chicken, black pepper, and mayo."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chicken Grill Sandwich')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="spicy chicken sandwich">
+              <div class="admin-item-info">
+                <h4>Spicy Chicken Sandwich</h4>
+                <p>₹119 | momos-sandwiches | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Spicy Chicken Sandwich"
+                        data-item-price="₹119"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Grilled sandwich packed with spicy peri-peri chicken chunks and cheese."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Spicy Chicken Sandwich')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="italian chicken sandwich">
+              <div class="admin-item-info">
+                <h4>Italian Chicken Sandwich</h4>
+                <p>₹129 | momos-sandwiches | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Italian Chicken Sandwich"
+                        data-item-price="₹129"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Sandwich loaded with chicken bites, pizza sauce, olives, and mozzarella."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Italian Chicken Sandwich')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="veg grill sandwich">
+              <div class="admin-item-info">
+                <h4>Veg Grill Sandwich</h4>
+                <p>₹89 | momos-sandwiches | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Veg Grill Sandwich"
+                        data-item-price="₹89"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Classic grilled sandwich filled with potato slice, tomato, onion, and spices."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Veg Grill Sandwich')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="paneer grill sandwich">
+              <div class="admin-item-info">
+                <h4>Paneer Grill Sandwich</h4>
+                <p>₹99 | momos-sandwiches | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Paneer Grill Sandwich"
+                        data-item-price="₹99"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Fresh sandwich grilled with cheese, spiced paneer cubes, and green chutney."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Paneer Grill Sandwich')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="cheese grill sandwich">
+              <div class="admin-item-info">
+                <h4>Cheese Grill Sandwich</h4>
+                <p>₹99 | momos-sandwiches | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Cheese Grill Sandwich"
+                        data-item-price="₹99"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Toasted sandwich loaded with extra processed cheese and classic butter toast."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Cheese Grill Sandwich')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="french fries">
+              <div class="admin-item-info">
+                <h4>French Fries</h4>
+                <p>₹49 | momos-sandwiches | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="French Fries"
+                        data-item-price="₹49"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Crispy golden-fried classic potato fingers salted to perfection."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('French Fries')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="perry perry fries">
+              <div class="admin-item-info">
+                <h4>Perry Perry Fries</h4>
+                <p>₹59 | momos-sandwiches | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Perry Perry Fries"
+                        data-item-price="₹59"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Classic golden fries tossed with spicy, tangy peri-peri seasoning."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Perry Perry Fries')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="cheese perry perry fries">
+              <div class="admin-item-info">
+                <h4>Cheese Perry Perry Fries</h4>
+                <p>₹79 | momos-sandwiches | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Cheese Perry Perry Fries"
+                        data-item-price="₹79"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Spicy peri-peri fries smothered in rich, warm liquid cheddar cheese sauce."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Cheese Perry Perry Fries')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="cheese garlic bread">
+              <div class="admin-item-info">
+                <h4>Cheese Garlic Bread</h4>
+                <p>₹109 | momos-sandwiches | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Cheese Garlic Bread"
+                        data-item-price="₹109"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Toasted sliced bread rubbed with garlic butter and loaded with gooey melted cheese."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Cheese Garlic Bread')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="crispy corn chill">
+              <div class="admin-item-info">
+                <h4>Crispy Corn Chill</h4>
+                <p>₹119 | momos-sandwiches | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Crispy Corn Chill"
+                        data-item-price="₹119"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Crunchy batter-fried sweet corn kernels tossed with fresh chillies, onions, and spices."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Crispy Corn Chill')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="veg strips">
+              <div class="admin-item-info">
+                <h4>Veg Strips</h4>
+                <p>₹119 | momos-sandwiches | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Veg Strips"
+                        data-item-price="₹119"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="8 Pcs. Crispy deep-fried seasoned vegetable fingers served with a tasty dipping sauce."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Veg Strips')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="veg smiley">
+              <div class="admin-item-info">
+                <h4>Veg Smiley</h4>
+                <p>₹119 | momos-sandwiches | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Veg Smiley"
+                        data-item-price="₹119"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="8 Pcs. Golden-fried crispy potato smiley faces served with sweet tomato ketchup."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Veg Smiley')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="veg spring roll">
+              <div class="admin-item-info">
+                <h4>Veg Spring Roll</h4>
+                <p>₹199 | momos-sandwiches | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Veg Spring Roll"
+                        data-item-price="₹199"
+                        data-item-category="momos-sandwiches"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="8 Pcs. Crispy golden pastry sheets wrapped around seasoned stir-fried vegetables."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Veg Spring Roll')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="crispy chicken maggi">
+              <div class="admin-item-info">
+                <h4>Crispy Chicken Maggi</h4>
+                <p>₹100 | maggi-noodles | Non-Veg ★</p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Crispy Chicken Maggi"
+                        data-item-price="₹100"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="true"
+                        data-item-desc="Everyone&#39;s favorite instant noodles tossed with crispy chicken pieces and spices."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Crispy Chicken Maggi')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="crispy chicken &amp; egg maggi">
+              <div class="admin-item-info">
+                <h4>Crispy Chicken &amp; Egg Maggi</h4>
+                <p>₹110 | maggi-noodles | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Crispy Chicken &amp; Egg Maggi"
+                        data-item-price="₹110"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Maggi cooked with scrambled egg, crispy chicken pieces, and masala."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Crispy Chicken &amp; Egg Maggi')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="egg maggi">
+              <div class="admin-item-info">
+                <h4>Egg Maggi</h4>
+                <p>₹65 | maggi-noodles | Non-Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Egg Maggi"
+                        data-item-price="₹65"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Non-Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Wok-cooked instant noodles scrambled with seasoned egg batter."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Egg Maggi')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="veg maggi">
+              <div class="admin-item-info">
+                <h4>Veg Maggi</h4>
+                <p>₹50 | maggi-noodles | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Veg Maggi"
+                        data-item-price="₹50"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Classic masala noodles cooked with fresh green peas, carrots, and onions."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Veg Maggi')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="veg butter maggi">
+              <div class="admin-item-info">
+                <h4>Veg Butter Maggi</h4>
+                <p>₹60 | maggi-noodles | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Veg Butter Maggi"
+                        data-item-price="₹60"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Masala noodles cooked with extra butter and fresh chopped coriander."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Veg Butter Maggi')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="veg cheese maggi">
+              <div class="admin-item-info">
+                <h4>Veg Cheese Maggi</h4>
+                <p>₹80 | maggi-noodles | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Veg Cheese Maggi"
+                        data-item-price="₹80"
+                        data-item-category="maggi-noodles"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Maggi noodles cooked with butter, vegetables, and topped with processed cheese."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Veg Cheese Maggi')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chocolate shake">
+              <div class="admin-item-info">
+                <h4>Chocolate Shake</h4>
+                <p>₹99 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chocolate Shake"
+                        data-item-price="₹99"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Thick, creamy blend of dark chocolate syrup, ice cream, and chilled milk."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chocolate Shake')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="strawberry shake">
+              <div class="admin-item-info">
+                <h4>Strawberry Shake</h4>
+                <p>₹89 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Strawberry Shake"
+                        data-item-price="₹89"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Creamy shake blended with sweet strawberry crush and vanilla ice cream."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Strawberry Shake')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="pineapple shake">
+              <div class="admin-item-info">
+                <h4>Pineapple Shake</h4>
+                <p>₹89 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Pineapple Shake"
+                        data-item-price="₹89"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Creamy shake blended with pineapple pulp and milk."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Pineapple Shake')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="blueberry shake">
+              <div class="admin-item-info">
+                <h4>Blueberry Shake</h4>
+                <p>₹109 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Blueberry Shake"
+                        data-item-price="₹109"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Thick premium shake blended with imported sweet blueberry sauce."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Blueberry Shake')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="blackcurrant shake">
+              <div class="admin-item-info">
+                <h4>Blackcurrant Shake</h4>
+                <p>₹99 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Blackcurrant Shake"
+                        data-item-price="₹99"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Rich shake with a tangy-sweet blackcurrant berry sauce blend."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Blackcurrant Shake')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="mango shake">
+              <div class="admin-item-info">
+                <h4>Mango Shake</h4>
+                <p>₹80 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Mango Shake"
+                        data-item-price="₹80"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Delicious seasonal mango shake blended with fresh alphonso mango pulp."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Mango Shake')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="oreo shake">
+              <div class="admin-item-info">
+                <h4>Oreo Shake</h4>
+                <p>₹109 | beverages-desserts | Veg ★</p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Oreo Shake"
+                        data-item-price="₹109"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="true"
+                        data-item-desc="Thick, creamy shake blended with Oreo cookies, vanilla ice cream, and chocolate syrup."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Oreo Shake')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="kit kat shake">
+              <div class="admin-item-info">
+                <h4>Kit Kat Shake</h4>
+                <p>₹119 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Kit Kat Shake"
+                        data-item-price="₹119"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Gourmet milkshake blended with KitKat chocolate bars and whipped cream."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Kit Kat Shake')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="cold coffee">
+              <div class="admin-item-info">
+                <h4>Cold Coffee</h4>
+                <p>₹70 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Cold Coffee"
+                        data-item-price="₹70"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Rich espresso shot blended with chilled milk and ice."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Cold Coffee')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="cold coffee &amp; ice cream">
+              <div class="admin-item-info">
+                <h4>Cold Coffee &amp; Ice Cream</h4>
+                <p>₹89 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Cold Coffee &amp; Ice Cream"
+                        data-item-price="₹89"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Rich espresso blended with milk and vanilla ice cream, topped with cocoa."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Cold Coffee &amp; Ice Cream')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="virgin mohito">
+              <div class="admin-item-info">
+                <h4>Virgin Mohito</h4>
+                <p>₹89 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Virgin Mohito"
+                        data-item-price="₹89"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Fizzy lime and fresh mint leaves muddled with sugar syrup and club soda."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Virgin Mohito')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="blue lagoon">
+              <div class="admin-item-info">
+                <h4>Blue Lagoon</h4>
+                <p>₹89 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Blue Lagoon"
+                        data-item-price="₹89"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Refreshing blue curaçao mocktail mixed with lemon soda and ice."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Blue Lagoon')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="cappuccino">
+              <div class="admin-item-info">
+                <h4>Cappuccino</h4>
+                <p>₹79 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Cappuccino"
+                        data-item-price="₹79"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Hot espresso topped with a deep, creamy layer of steamed milk foam."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Cappuccino')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="flat white">
+              <div class="admin-item-info">
+                <h4>Flat white</h4>
+                <p>₹99 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Flat white"
+                        data-item-price="₹99"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Smooth espresso shot poured over velvety, warm micro-foamed milk."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Flat white')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="mocha">
+              <div class="admin-item-info">
+                <h4>Mocha</h4>
+                <p>₹109 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Mocha"
+                        data-item-price="₹109"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Hot coffee blended with rich chocolate fudge and steamed milk."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Mocha')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="latte">
+              <div class="admin-item-info">
+                <h4>Latte</h4>
+                <p>₹99 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Latte"
+                        data-item-price="₹99"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Milky hot coffee featuring a single espresso shot and warm milk."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Latte')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="classic coffee">
+              <div class="admin-item-info">
+                <h4>Classic Coffee</h4>
+                <p>₹49 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Classic Coffee"
+                        data-item-price="₹49"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Classic hot milk coffee brewed to standard Patna lounge style."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Classic Coffee')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="lemon tea">
+              <div class="admin-item-info">
+                <h4>Lemon Tea</h4>
+                <p>₹29 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Lemon Tea"
+                        data-item-price="₹29"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Warm black tea brewed with fresh lemon juice and honey."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Lemon Tea')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="espresso shot">
+              <div class="admin-item-info">
+                <h4>Espresso shot</h4>
+                <p>₹49 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Espresso shot"
+                        data-item-price="₹49"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Intense, concentrated shot of premium dark-roasted coffee bean."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Espresso shot')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="americano">
+              <div class="admin-item-info">
+                <h4>Americano</h4>
+                <p>₹79 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Americano"
+                        data-item-price="₹79"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="Rich hot espresso shot diluted with hot water for clean flavor."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Americano')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="chocolate ice cream">
+              <div class="admin-item-info">
+                <h4>Chocolate Ice Cream</h4>
+                <p>₹70 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Chocolate Ice Cream"
+                        data-item-price="₹70"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="2 Scoops. Rich premium chocolate ice cream cups."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Chocolate Ice Cream')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="strawberry ice cream">
+              <div class="admin-item-info">
+                <h4>Strawberry Ice Cream</h4>
+                <p>₹70 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Strawberry Ice Cream"
+                        data-item-price="₹70"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="2 Scoops. Creamy pink strawberry ice cream cups."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Strawberry Ice Cream')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="mango ice cream">
+              <div class="admin-item-info">
+                <h4>Mango Ice Cream</h4>
+                <p>₹70 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Mango Ice Cream"
+                        data-item-price="₹70"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="2 Scoops. Sweet mango pulp flavored ice cream cups."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Mango Ice Cream')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="blackcurrant ice cream">
+              <div class="admin-item-info">
+                <h4>Blackcurrant Ice Cream</h4>
+                <p>₹70 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Blackcurrant Ice Cream"
+                        data-item-price="₹70"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="2 Scoops. Sweet blackcurrant berry flavored ice cream cups."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Blackcurrant Ice Cream')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="pistachio ice cream">
+              <div class="admin-item-info">
+                <h4>Pistachio Ice Cream</h4>
+                <p>₹70 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Pistachio Ice Cream"
+                        data-item-price="₹70"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="2 Scoops. Premium pistachio nut flavored ice cream cups."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Pistachio Ice Cream')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="tooty fruity ice cream">
+              <div class="admin-item-info">
+                <h4>Tooty Fruity Ice Cream</h4>
+                <p>₹70 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Tooty Fruity Ice Cream"
+                        data-item-price="₹70"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="2 Scoops. Ice cream cups loaded with sweet glazed tooty-fruity cubes."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Tooty Fruity Ice Cream')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="american nuts ice cream">
+              <div class="admin-item-info">
+                <h4>American Nuts Ice Cream</h4>
+                <p>₹70 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="American Nuts Ice Cream"
+                        data-item-price="₹70"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="2 Scoops. Rich nut-cream ice cream filled with almonds and cashews."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('American Nuts Ice Cream')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="blind love ice cream">
+              <div class="admin-item-info">
+                <h4>Blind Love Ice Cream</h4>
+                <p>₹70 | beverages-desserts | Veg </p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Blind Love Ice Cream"
+                        data-item-price="₹70"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="false"
+                        data-item-desc="2 Scoops. Signature sweet berry ice cream scoops."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Blind Love Ice Cream')">Delete</button>
+              </div>
+            </div>
+          
+            <div class="admin-item-row" data-name="hot chocolate lava brownie">
+              <div class="admin-item-info">
+                <h4>Hot Chocolate Lava Brownie</h4>
+                <p>₹99 | beverages-desserts | Veg ★</p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="Hot Chocolate Lava Brownie"
+                        data-item-price="₹99"
+                        data-item-category="beverages-desserts"
+                        data-item-badge="Veg"
+                        data-item-bestseller="true"
+                        data-item-desc="Gooey chocolate fudge brownie cup topped with heavy chocolate chips and lava sauce."
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('Hot Chocolate Lava Brownie')">Delete</button>
+              </div>
+            </div>
+          
+        
+      </div>
+    </div>
+  </div>
+
+</main>
+
+  <!-- --- FOOTER --- -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="logo" style="margin-bottom: 1rem;">
+          <div class="logo-icon" style="padding: 2px;">
+            <img src="assets/images/logo.png" alt="CHICK'N'BUN'S Logo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%; background: white;">
+          </div>
+          CHICK'N'BUN'S
+        </div>
+        <p>Serving premium comfort street food with high-fidelity aesthetics on the banks of Ganga near Kangan Ghat.</p>
+        <div class="social-links">
+          <a href="https://instagram.com/chick_n_buns" target="_blank" class="social-icon">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>Sitemap</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Explore Menu</a></li>
+          <li><a href="gallery.html">Photo Gallery</a></li>
+          <li><a href="contact.html">Location & Contact</a></li>
+          <li><a href="support.html">Owner Support</a></li>
+          <li><a href="admin.html">Admin Panel</a></li>
+          <li><a href="developers.html">Developers Credits</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Contact Us</h3>
+        <ul class="footer-contact-info">
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <span>Near Kangan Ghat, Banks of Ganga River, Patna, Bihar 800008</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            <a href="tel:+919801351304">+91 98013 51304</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm3.3 15.3L11 13V7h1.5v5.25l3.5 2.1-.7 1.25z"/></svg>
+            <span>11:00 AM - 11:00 PM Daily</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 CHICK'N'BUN'S. All Rights Reserved.</p>
+      <p>Elevated by <a href="developers.html" style="color: var(--accent-gold); text-decoration: underline; font-weight: 700;">Zephyr Devs</a></p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/cart.js"></script>
+
+  <!-- Dynamic Loader Fadeout Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const loader = document.getElementById('page-loader');
+      const bar = document.getElementById('loader-bar');
+      
+      // Simulate loading state progress
+      let progress = 0;
+      const interval = setInterval(() => {
+        progress += Math.random() * 20;
+        if (progress >= 100) {
+          progress = 100;
+          clearInterval(interval);
+          
+          // Complete load
+          setTimeout(() => {
+            loader.style.opacity = '0';
+            loader.style.visibility = 'hidden';
+          }, 300);
+        }
+        bar.style.width = `${progress}%`;
+      }, 50);
+
+      window.addEventListener('load', () => {
+        clearInterval(interval);
+        bar.style.width = '100%';
+        setTimeout(() => {
+          loader.style.opacity = '0';
+          loader.style.visibility = 'hidden';
+        }, 200);
+      });
+    });
+  </script>
+</body>
+</html>
+
+
+<script>
+  // 1. Search filter functionality
+  document.getElementById('item-search').addEventListener('input', (e) => {
+    const query = e.target.value.toLowerCase();
+    const rows = document.querySelectorAll('.admin-item-row');
+    rows.forEach(row => {
+      const name = row.getAttribute('data-name');
+      if (name.includes(query)) {
+        row.style.display = 'flex';
+      } else {
+        row.style.display = 'none';
+      }
+    });
+  });
+
+  // Helper to show status message
+  function showMessage(elementId, text, isSuccess) {
+    const el = document.getElementById(elementId);
+    el.innerText = text;
+    el.className = `admin-message ${isSuccess ? 'msg-success' : 'msg-error'}`;
+    el.style.display = 'block';
+    
+    // Hide message after 5 seconds
+    setTimeout(() => {
+      el.style.display = 'none';
+    }, 5000);
+  }
+
+  // 2. Submit Add/Edit Item Form
+  document.getElementById('add-item-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    
+    const password = document.getElementById('admin-pass').value;
+    if (!password) {
+      showMessage('add-msg', 'Please enter your Admin Password above.', false);
+      return;
+    }
+    
+    const oldName = document.getElementById('old-item-name').value;
+    const isEdit = oldName !== "";
+
+    const payload = {
+      password: password,
+      item: {
+        name: document.getElementById('item-name').value.trim(),
+        price: document.getElementById('item-price').value.trim(),
+        category: document.getElementById('item-category').value,
+        badge: document.getElementById('item-badge').value,
+        isBestseller: document.getElementById('item-bestseller').checked,
+        description: document.getElementById('item-desc').value.trim()
+      }
+    };
+
+    if (isEdit) {
+      payload.oldName = oldName;
+    }
+    
+    try {
+      const url = isEdit ? '/api/admin/menu/update' : '/api/admin/menu/add';
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      
+      const data = await res.json();
+      if (res.ok) {
+        const actionWord = isEdit ? 'updated' : 'added';
+        showMessage('add-msg', `Success! Item ${actionWord} successfully. Rebuilding static pages...`, true);
+        document.getElementById('add-item-form').reset();
+        document.getElementById('old-item-name').value = "";
+        
+        // Reset form controls
+        document.getElementById('form-title').innerText = "Add New Menu Item";
+        document.getElementById('submit-btn').innerText = "Add Item to Menu";
+        document.getElementById('cancel-edit-btn').style.display = "none";
+        
+        // Wait 2.5 seconds for static rebuild, then reload page to show updated list
+        setTimeout(() => {
+          window.location.reload();
+        }, 2500);
+      } else {
+        showMessage('add-msg', data.error || `Failed to ${isEdit ? 'update' : 'add'} item.`, false);
+      }
+    } catch (err) {
+      showMessage('add-msg', 'Network error connecting to Express server API.', false);
+    }
+  });
+
+  // 3. Initiate Edit Mode
+  function initiateEdit(btn) {
+    const name = btn.getAttribute('data-item-name');
+    const price = btn.getAttribute('data-item-price');
+    const category = btn.getAttribute('data-item-category');
+    const badge = btn.getAttribute('data-item-badge');
+    const isBestseller = btn.getAttribute('data-item-bestseller') === 'true';
+    const description = btn.getAttribute('data-item-desc');
+
+    // Populate form fields
+    document.getElementById('old-item-name').value = name;
+    document.getElementById('item-name').value = name;
+    document.getElementById('item-price').value = price;
+    document.getElementById('item-category').value = category;
+    document.getElementById('item-badge').value = badge;
+    document.getElementById('item-bestseller').checked = isBestseller;
+    document.getElementById('item-desc').value = description;
+
+    // Change form state to Edit
+    document.getElementById('form-title').innerText = "Edit Menu Item";
+    document.getElementById('submit-btn').innerText = "Save Changes";
+    document.getElementById('cancel-edit-btn').style.display = "block";
+
+    // Scroll to form card
+    window.scrollTo({
+      top: document.getElementById('form-title').offsetTop - 100,
+      behavior: 'smooth'
+    });
+  }
+
+  // 4. Cancel Edit Mode
+  document.getElementById('cancel-edit-btn').addEventListener('click', () => {
+    // Reset form fields
+    document.getElementById('add-item-form').reset();
+    document.getElementById('old-item-name').value = "";
+
+    // Revert form state to Add
+    document.getElementById('form-title').innerText = "Add New Menu Item";
+    document.getElementById('submit-btn').innerText = "Add Item to Menu";
+    document.getElementById('cancel-edit-btn').style.display = "none";
+  });
+
+  // 5. Delete Item Action
+  async function deleteItem(itemName) {
+    const password = document.getElementById('admin-pass').value;
+    if (!password) {
+      showMessage('del-msg', 'Please enter your Admin Password in the field above first.', false);
+      window.scrollTo({ top: document.querySelector('.auth-section').offsetTop - 100, behavior: 'smooth' });
+      return;
+    }
+    
+    if (!confirm(`Are you sure you want to remove "${itemName}" from the menu?`)) {
+      return;
+    }
+    
+    const payload = {
+      password: password,
+      name: itemName
+    };
+    
+    try {
+      const res = await fetch('/api/admin/menu/delete', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      
+      const data = await res.json();
+      if (res.ok) {
+        showMessage('del-msg', `Success! "${itemName}" removed. Rebuilding static pages...`, true);
+        
+        // Wait 2.5 seconds for static rebuild, then reload page
+        setTimeout(() => {
+          window.location.reload();
+        }, 2500);
+      } else {
+        showMessage('del-msg', data.error || 'Failed to delete item.', false);
+      }
+    } catch (err) {
+      showMessage('del-msg', 'Network error connecting to Express server API.', false);
+    }
+  }
+</script>

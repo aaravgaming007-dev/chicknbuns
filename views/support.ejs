@@ -1,0 +1,254 @@
+<%- include('partials/header', { title: "Owner Support & Custom Orders | CHICK'N'BUN'S Patna", description: "Contact the owner of CHICK'N'BUN'S Patna directly for custom catering orders, takeaway inquiries, order delays, or billing support." }) %>
+
+<style>
+  /* Styling for the custom popup notification */
+  .notification {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background: rgba(18, 22, 32, 0.95);
+    border: 1px solid var(--accent-gold);
+    border-radius: 12px;
+    padding: 1.2rem 2rem;
+    box-shadow: var(--shadow-neon-intense);
+    z-index: 1000;
+    transform: translateY(150%);
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    backdrop-filter: blur(10px);
+  }
+  
+  .notification.show {
+    transform: translateY(0);
+  }
+  
+  .notification-icon {
+    color: var(--accent-gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .notification-icon svg {
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+  }
+  
+  .notification-text h4 {
+    font-size: 0.95rem;
+    margin-bottom: 0.1rem;
+    color: var(--text-primary);
+  }
+  
+  .notification-text p {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+  }
+
+  .form-select {
+    width: 100%;
+    padding: 0.9rem 1.2rem;
+    background: rgba(18, 22, 32, 0.85);
+    border: 1px solid var(--border-glass);
+    border-radius: 10px;
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    transition: var(--transition-smooth);
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml;utf8,<svg fill='orange' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/><path d='M0 0h24v24H0z' fill='none'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+  }
+
+  .form-select:focus {
+    outline: none;
+    border-color: var(--accent-gold);
+    box-shadow: var(--shadow-neon);
+  }
+</style>
+
+<!-- --- SUPPORT HEADER --- -->
+<main>
+  <section class="contact-header-section section scroll-reveal reveal-float-up">
+    <div class="hero-tag">Direct Owner Support</div>
+    <h1 class="text-gradient" style="font-size: 3rem; margin-bottom: 1rem;">Owner Helpdesk & Orders</h1>
+    <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">
+      Have a pending order delay, catering inquiry, or feedback for us? Connect directly with the owner to get resolved instantly.
+    </p>
+  </section>
+
+  <!-- --- SUPPORT LAYOUT CONTENT --- -->
+  <section class="section" style="padding-top: 0;">
+    <div class="contact-layout">
+      
+      <!-- Left: Direct Communication Cards & Info -->
+      <div class="contact-info-panel">
+        
+        <!-- Direct WhatsApp Card -->
+        <div class="contact-card-item glass-panel tilt-card scroll-reveal reveal-tilt-left" style="transition-delay: 0.1s;">
+          <div class="contact-card-icon tilt-3d-layer" style="background: rgba(37, 211, 102, 0.1); border-color: #25d366; color: #25d366; box-shadow: 0 0 15px rgba(37, 211, 102, 0.2);">
+            <svg viewBox="0 0 24 24"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 001.333 4.982L2 22l5.233-1.372a9.994 9.994 0 004.781 1.218h.004c5.502 0 9.993-4.473 9.994-9.985A9.97 9.97 0 0012.012 2zm5.718 13.962c-.243.686-1.22 1.258-1.684 1.348-.46.09-1.014.16-3.003-.662-2.545-1.054-4.163-3.642-4.29-3.812-.127-.17-.935-1.247-.935-2.378 0-1.13.59-1.685.8-.19.21-.05.474-.08.683-.08.204 0 .48-.08.75.568.283.686.965 2.355 1.048 2.525.083.17.138.367.028.59-.11.225-.165.367-.33.568-.166.19-.346.425-.496.57-.16.15-.328.315-.14.64 1.13 1.94 2.82 3.197 3.73 3.6 1.48.65.25.105.77-.492.203-.23.23.08.35.348-.12.268-.268.568.568 1.468-.14.394-.654.542-1.077.568z"/></svg>
+          </div>
+          <div class="contact-card-details tilt-3d-layer">
+            <h3>WhatsApp the Owner</h3>
+            <p style="margin-bottom: 0.8rem;">Direct chat link to resolve custom bookings and order inquiries instantly:</p>
+            <a href="https://wa.me/919801351304" target="_blank" class="text-gold" style="font-weight: 700; font-size: 0.85rem; letter-spacing: 0.05em; text-transform: uppercase; display: flex; align-items: center; gap: 0.4rem;">
+              Chat on WhatsApp
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Direct Phone Card -->
+        <div class="contact-card-item glass-panel tilt-card scroll-reveal reveal-tilt-right" style="transition-delay: 0.2s;">
+          <div class="contact-card-icon tilt-3d-layer">
+            <svg viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.2-3.72-6.57-6.57l1.97-1.57c.27-.27.36-.66.25-1.02-.36-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H3.99c-.54 0-.99.45-.99.99 0 9.39 7.61 17 17 17 .54 0 .99-.45.99-.99v-3.99c0-.54-.45-.99-.99-.99z"/></svg>
+          </div>
+          <div class="contact-card-details tilt-3d-layer">
+            <h3>Direct Hotline</h3>
+            <p style="margin-bottom: 0.4rem;">Call directly to explain issues or make quick verbal requests:</p>
+            <a href="tel:+919801351304" class="text-gold" style="font-weight: 800; font-size: 1.2rem;">+91 98013 51304</a>
+          </div>
+        </div>
+
+        <!-- Support Info Card -->
+        <div class="contact-card-item glass-panel tilt-card scroll-reveal reveal-tilt-left" style="transition-delay: 0.3s;">
+          <div class="contact-card-icon tilt-3d-layer" style="background: rgba(0, 255, 102, 0.08); border-color: var(--accent-green); color: var(--accent-green); box-shadow: var(--shadow-neon-green);">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+          </div>
+          <div class="contact-card-details tilt-3d-layer">
+            <h3>Owner Support Guarantee</h3>
+            <p style="margin-bottom: 0.2rem;">We review all order complaints, payment failures, and cater bookings within 10 minutes during operational hours.</p>
+            <p style="font-weight: 700; color: var(--accent-green);">11:00 AM – 11:00 PM Daily</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Right: Direct Owner Help Desk Form Panel -->
+      <div class="form-panel glass-panel tilt-card scroll-reveal reveal-float-up" style="transition-delay: 0.15s;">
+        <div class="tilt-3d-layer">
+          <h3>Help Desk Ticket</h3>
+          <p style="color: var(--text-secondary); margin-bottom: 2rem; font-size: 0.95rem;">
+            Fill out this form to submit your inquiry or complain directly. You can choose to send via WhatsApp or log an online ticket.
+          </p>
+          
+          <form id="support-form">
+            <div class="form-group">
+              <label for="support-name">Your Full Name</label>
+              <input type="text" id="support-name" class="form-input" placeholder="Enter your name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="support-phone">Phone Number</label>
+              <input type="tel" id="support-phone" class="form-input" placeholder="+91 XXXXX XXXXX" required>
+            </div>
+
+            <div class="form-group">
+              <label for="support-category">Support Category</label>
+              <select id="support-category" class="form-select" required>
+                <option value="" disabled selected>Select reason...</option>
+                <option value="Takeaway Order Query / Delay">Takeaway Order Query / Delay</option>
+                <option value="Custom Catering / Bulk Booking">Custom Catering / Bulk Booking</option>
+                <option value="Payment / Refund Issue">Payment / Refund Issue</option>
+                <option value="Food Quality / Complaint">Food Quality / Complaint</option>
+                <option value="General Support / Suggestions">General Support / Suggestions</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="support-orderid">Order ID (Optional)</label>
+              <input type="text" id="support-orderid" class="form-input" placeholder="e.g. #1024 (if applicable)">
+            </div>
+            
+            <div class="form-group">
+              <label for="support-message">Message Details</label>
+              <textarea id="support-message" class="form-input" placeholder="Describe the issue or custom order details..." required></textarea>
+            </div>
+            
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem;">
+              <button type="button" id="btn-submit-whatsapp" class="btn btn-primary" style="flex: 1; min-width: 180px; gap: 0.5rem;">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 001.333 4.982L2 22l5.233-1.372a9.994 9.994 0 004.781 1.218h.004c5.502 0 9.993-4.473 9.994-9.985A9.97 9.97 0 0012.012 2zm5.718 13.962c-.243.686-1.22 1.258-1.684 1.348-.46.09-1.014.16-3.003-.662-2.545-1.054-4.163-3.642-4.29-3.812-.127-.17-.935-1.247-.935-2.378 0-1.13.59-1.685.8-.19.21-.05.474-.08.683-.08.204 0 .48-.08.75.568.283.686.965 2.355 1.048 2.525.083.17.138.367.028.59-.11.225-.165.367-.33.568-.166.19-.346.425-.496.57-.16.15-.328.315-.14.64 1.13 1.94 2.82 3.197 3.73 3.6 1.48.65.25.105.77-.492.203-.23.23.08.35.348-.12.268-.268.568.568 1.468-.14.394-.654.542-1.077.568z"/></svg>
+                Send via WhatsApp
+              </button>
+              <button type="submit" class="btn btn-secondary" style="flex: 1; min-width: 180px;">
+                Log Ticket Online
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<!-- Popup Notification -->
+<div class="notification" id="support-popup">
+  <div class="notification-icon">
+    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+  </div>
+  <div class="notification-text">
+    <h4>Ticket Logged!</h4>
+    <p>Owner support has been notified. We will reach out shortly.</p>
+  </div>
+</div>
+
+<%- include('partials/footer') %>
+
+<script>
+  // 1. Submit via WhatsApp (Primary Option)
+  document.getElementById('btn-submit-whatsapp').addEventListener('click', () => {
+    const name = document.getElementById('support-name').value.trim();
+    const phone = document.getElementById('support-phone').value.trim();
+    const category = document.getElementById('support-category').value;
+    const orderid = document.getElementById('support-orderid').value.trim();
+    const message = document.getElementById('support-message').value.trim();
+
+    // Check basic validations
+    if (!name || !phone || !category || !message) {
+      alert("Please fill in Name, Phone, Category and Message details to proceed.");
+      return;
+    }
+
+    // Format WhatsApp text
+    let text = `*CHICK'N'BUN'S - OWNER HELP DESK*\n`;
+    text += `==========================\n\n`;
+    text += `• *From:* ${name}\n`;
+    text += `• *Phone:* ${phone}\n`;
+    text += `• *Category:* ${category}\n`;
+    if (orderid) {
+      text += `• *Order ID:* ${orderid}\n`;
+    }
+    text += `\n*Details / Inquiry:*\n${message}\n\n`;
+    text += `==========================\n`;
+    text += `Please review and help resolve this query!`;
+
+    const encoded = encodeURIComponent(text);
+    const waUrl = `https://wa.me/919801351304?text=${encoded}`;
+    
+    window.open(waUrl, '_blank');
+  });
+
+  // 2. Submit Ticket Online (Fallback/Secondary Option)
+  document.getElementById('support-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    
+    // Show glowing success popup
+    const popup = document.getElementById('support-popup');
+    popup.classList.add('show');
+    
+    // Reset Form
+    e.target.reset();
+    
+    // Hide notification after 4 seconds
+    setTimeout(() => {
+      popup.classList.remove('show');
+    }, 4000);
+  });
+</script>

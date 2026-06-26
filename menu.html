@@ -1,0 +1,2309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Digital Menu | CHICK&#39;N&#39;BUN&#39;S Patna | Best Cafe near Kangan Ghat</title>
+  <meta name="description" content="Explore the CHICK&#39;N&#39;BUN&#39;S interactive menu. From signature crispy chicken cheese burgers and cheese burst pizzas to rolls, momos, Maggi, and custom milkshakes.">
+  <meta name="keywords" content="best restaurant in patna, top chicken burgers in patna city, best riverfront cafe near kangan ghat, loaded cheese burst pizza patna, patna cafes, street food patna, restaurants in patna, kangan ghat lounge">
+  
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:title" content="CHICK'N'BUN'S Patna | Best Riverfront Cafe">
+  <meta property="og:description" content="Indulge in crispy burgers, cheese pull pizzas, and thick milkshakes on the banks of Ganga at Patna's best riverfront lounge.">
+  <meta property="og:type" content="website">
+  
+  <!-- CSS Stylesheet & Brand Favicon -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+
+  <!-- LocalBusiness Schema (SEO Structured Data) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "CHICK'N'BUN'S",
+    "image": "https://zephyr-devs.vercel.app/logo.png",
+    "@id": "https://zephyr-devs.vercel.app/#restaurant",
+    "url": "https://zephyr-devs.vercel.app",
+    "telephone": "+919801351304",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Near Kangan Ghat, Banks of Ganga River, Patna City",
+      "addressLocality": "Patna",
+      "addressRegion": "Bihar",
+      "postalCode": "800008",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 25.602640,
+      "longitude": 85.217387
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "23:00"
+    },
+    "servesCuisine": [
+      "Chicken Burgers",
+      "Pizzas",
+      "Beverages",
+      "Snacks"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- --- Page Loading Screen --- -->
+  <div id="page-loader" class="glass-panel" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: var(--bg-darker); z-index: 9999; display: flex; flex-direction: column; justify-content: center; align-items: center; transition: opacity 0.5s ease, visibility 0.5s ease; backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);">
+    <div style="text-align: center;">
+      <!-- Glowing Logo Icon Animation -->
+      <div class="logo-icon animate-float-slow" style="width: 130px; height: 130px; margin: 0 auto 2rem; font-size: 2rem; border-radius: 50%; background: linear-gradient(135deg, var(--accent-neon), var(--accent-gold)); display: flex; align-items: center; justify-content: center; box-shadow: 0 0 50px rgba(255, 170, 0, 0.55); border: 2px solid rgba(255,255,255,0.15); padding: 6px;">
+        <img src="assets/images/logo.png" alt="CHICK'N'BUN'S Logo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%; background: white;">
+      </div>
+      <h2 class="text-gradient" style="font-size: 2.2rem; letter-spacing: 0.1em; margin-bottom: 0.8rem; font-weight: 800; text-transform: uppercase;">CHICK'N'BUN'S</h2>
+      <p style="color: var(--text-secondary); font-size: 0.85rem; letter-spacing: 0.2em; text-transform: uppercase;">Entering the Lounge...</p>
+      
+      <!-- Liquid Glass Progress Bar -->
+      <div style="width: 200px; height: 4px; background: rgba(255,255,255,0.05); border-radius: 10px; margin: 1.5rem auto 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.05);">
+        <div id="loader-bar" style="width: 0%; height: 100%; background: linear-gradient(90deg, var(--accent-neon), var(--accent-gold)); border-radius: 10px; transition: width 0.1s ease; box-shadow: 0 0 10px var(--accent-gold);"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Immersive Live Background Canvas -->
+  <canvas id="live-bg"></canvas>
+
+  <!-- Ambient background glowing orbs -->
+  <div class="bg-orb bg-orb-1 parallax-item" data-scroll-speed="-0.12"></div>
+  <div class="bg-orb bg-orb-2 parallax-item" data-scroll-speed="0.12"></div>
+
+  <!-- --- HEADER / NAVIGATION --- -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon" style="padding: 2px;">
+          <img src="assets/images/logo.png" alt="CHICK'N'BUN'S Logo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%; background: white;">
+        </div>
+        CHICK'N'BUN'S
+      </a>
+      
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="menu.html" class="nav-link">Menu</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="contact.html" class="nav-link">Location</a></li>
+        <li><a href="support.html" class="nav-link">Support</a></li>
+        <li><a href="tel:+919801351304" class="cta-nav">Call to Order</a></li>
+      </ul>
+    </div>
+  </header>
+
+
+<style>
+  /* Unique modal style for printed menu zoom-in */
+  .modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(5, 6, 9, 0.95);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    backdrop-filter: blur(10px);
+  }
+  
+  .modal-content {
+    max-width: 90%;
+    max-height: 90vh;
+    border-radius: 12px;
+    box-shadow: 0 0 50px rgba(255, 170, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    object-fit: contain;
+  }
+  
+  .modal-close {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    font-size: 2rem;
+    color: #fff;
+    cursor: pointer;
+    font-family: sans-serif;
+    transition: var(--transition-fast);
+  }
+  
+  .modal-close:hover {
+    color: var(--accent-gold);
+  }
+  
+  /* Menu filter grid animation states */
+  .menu-item-card {
+    transition: opacity 0.4s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  
+  .menu-item-card.hidden {
+    display: none;
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  
+  .menu-item-card.visible {
+    display: flex;
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+</style>
+
+<!-- --- MENU HEADER --- -->
+<main>
+  <section class="menu-header-section section scroll-reveal reveal-float-up">
+    <div class="hero-tag">Interactive Digital Menu</div>
+    <h1 class="text-gradient" style="font-size: 3rem; margin-bottom: 1rem;">The Weightless Lounge Menu</h1>
+    <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">
+      Filter through our category switcher. Indulge in crispy burgers, oven-fresh pizzas, spicy momos, wraps, sandwiches, Maggi, and loaded shakes.
+    </p>
+
+    <!-- Category Filter Tabs -->
+    <div class="menu-categories">
+      <button class="category-tab active" data-category="all">Show All</button>
+      <button class="category-tab" data-category="burgers-pizzas">Burgers & Pizzas</button>
+      <button class="category-tab" data-category="rolls-wraps">Rolls & Wraps</button>
+      <button class="category-tab" data-category="momos-sandwiches">Momos & Sandwiches</button>
+      <button class="category-tab" data-category="maggi-noodles">Maggi & Noodles</button>
+      <button class="category-tab" data-category="beverages-desserts">Beverages & Shakes</button>
+    </div>
+  </section>
+
+  <!-- --- DIGITAL MENU GRID (Server-Side Rendered) --- -->
+  <section class="section" style="padding-top: 0;">
+    <div class="menu-grid" id="menu-grid">
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="burgers-pizzas">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Classic Chicken Cheese Burger</h3>
+              <span class="menu-item-price">₹109</span>
+            </div>
+            
+              <div style="margin-bottom: 0.4rem;"><span style="font-size: 0.6rem; background: rgba(255, 170, 0, 0.15); color: var(--accent-gold); border: 1px solid rgba(255, 170, 0, 0.3); padding: 0.15rem 0.4rem; border-radius: 4px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: inline-block;">★ Bestseller</span></div>
+            
+            <p class="menu-item-desc">Flame-grilled chicken patty loaded with cheese slices, rich mayonnaise, and chilli sauces.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Classic Chicken Cheese Burger" data-price="₹109" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="burgers-pizzas">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chicken Loaded Pizza</h3>
+              <span class="menu-item-price">₹199</span>
+            </div>
+            
+              <div style="margin-bottom: 0.4rem;"><span style="font-size: 0.6rem; background: rgba(255, 170, 0, 0.15); color: var(--accent-gold); border: 1px solid rgba(255, 170, 0, 0.3); padding: 0.15rem 0.4rem; border-radius: 4px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: inline-block;">★ Bestseller</span></div>
+            
+            <p class="menu-item-desc">Cheese burst pizza loaded with chicken chunks, red onion slices, green bell peppers, and jalapeños.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chicken Loaded Pizza" data-price="₹199" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="burgers-pizzas">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Double Cheese Margherita Pizza</h3>
+              <span class="menu-item-price">₹149</span>
+            </div>
+            
+            <p class="menu-item-desc">Freshly baked flat pizza topped with extra mozzarella and classic Italian herbs.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Double Cheese Margherita Pizza" data-price="₹149" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="burgers-pizzas">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Paneer Supreme Pizza</h3>
+              <span class="menu-item-price">₹179</span>
+            </div>
+            
+            <p class="menu-item-desc">Diced paneer cubes, sweet corn, capsicum, and onions baked with rich garlic butter.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Veg Paneer Supreme Pizza" data-price="₹179" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chilli Chicken</h3>
+              <span class="menu-item-price">₹149</span>
+            </div>
+            
+              <div style="margin-bottom: 0.4rem;"><span style="font-size: 0.6rem; background: rgba(255, 170, 0, 0.15); color: var(--accent-gold); border: 1px solid rgba(255, 170, 0, 0.3); padding: 0.15rem 0.4rem; border-radius: 4px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: inline-block;">★ Bestseller</span></div>
+            
+            <p class="menu-item-desc">6 Pcs. Crispy chicken cubes tossed with onions, bell peppers, and spicy soy-chilli glaze.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chilli Chicken" data-price="₹149" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chicken Drums Of Heaven</h3>
+              <span class="menu-item-price">₹199</span>
+            </div>
+            
+              <div style="margin-bottom: 0.4rem;"><span style="font-size: 0.6rem; background: rgba(255, 170, 0, 0.15); color: var(--accent-gold); border: 1px solid rgba(255, 170, 0, 0.3); padding: 0.15rem 0.4rem; border-radius: 4px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: inline-block;">★ Bestseller</span></div>
+            
+            <p class="menu-item-desc">6 Pcs. Crispy chicken lollipops glazed in sweet and spicy Schezwan sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chicken Drums Of Heaven" data-price="₹199" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chicken 65</h3>
+              <span class="menu-item-price">₹149</span>
+            </div>
+            
+            <p class="menu-item-desc">6 Pcs. Deep-fried spicy chicken bites tempered with curry leaves and green chillies.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chicken 65" data-price="₹149" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chilli Mushroom</h3>
+              <span class="menu-item-price">₹149</span>
+            </div>
+            
+            <p class="menu-item-desc">6 Pcs. Fresh button mushrooms sautéed in a tangy Indo-Chinese chilli gravy.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chilli Mushroom" data-price="₹149" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chilli Paneer</h3>
+              <span class="menu-item-price">₹149</span>
+            </div>
+            
+            <p class="menu-item-desc">6 Pcs. Golden paneer cubes tossed in a spicy soy sauce with spring onions.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chilli Paneer" data-price="₹149" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chicken Noodles (Half)</h3>
+              <span class="menu-item-price">₹70</span>
+            </div>
+            
+            <p class="menu-item-desc">Half portion stir-fried Hakka noodles cooked with eggs, chicken strips, and soy sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chicken Noodles (Half)" data-price="₹70" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chicken Noodles (Full)</h3>
+              <span class="menu-item-price">₹129</span>
+            </div>
+            
+            <p class="menu-item-desc">Full portion stir-fried Hakka noodles cooked with eggs, chicken strips, and soy sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chicken Noodles (Full)" data-price="₹129" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chicken &amp; Egg Noodles (Half)</h3>
+              <span class="menu-item-price">₹75</span>
+            </div>
+            
+            <p class="menu-item-desc">Half portion noodles tossed with egg scramble, seasoned chicken bits, and spices.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chicken &amp; Egg Noodles (Half)" data-price="₹75" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chicken &amp; Egg Noodles (Full)</h3>
+              <span class="menu-item-price">₹139</span>
+            </div>
+            
+            <p class="menu-item-desc">Full portion noodles tossed with egg scramble, seasoned chicken bits, and spices.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chicken &amp; Egg Noodles (Full)" data-price="₹139" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chicken Schzewan Noodles (Half)</h3>
+              <span class="menu-item-price">₹80</span>
+            </div>
+            
+            <p class="menu-item-desc">Half portion spicy stir-fried Chinese noodles cooked with chicken and Schezwan glaze.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chicken Schzewan Noodles (Half)" data-price="₹80" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chicken Schzewan Noodles (Full)</h3>
+              <span class="menu-item-price">₹149</span>
+            </div>
+            
+            <p class="menu-item-desc">Full portion spicy stir-fried Chinese noodles cooked with chicken and Schezwan glaze.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chicken Schzewan Noodles (Full)" data-price="₹149" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Egg Noodles (Half)</h3>
+              <span class="menu-item-price">₹60</span>
+            </div>
+            
+            <p class="menu-item-desc">Half portion stir-fried noodles loaded with egg scramble and mixed vegetables.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Egg Noodles (Half)" data-price="₹60" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Egg Noodles (Full)</h3>
+              <span class="menu-item-price">₹109</span>
+            </div>
+            
+            <p class="menu-item-desc">Full portion stir-fried noodles loaded with egg scramble and mixed vegetables.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Egg Noodles (Full)" data-price="₹109" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Noodles (Half)</h3>
+              <span class="menu-item-price">₹50</span>
+            </div>
+            
+            <p class="menu-item-desc">Half portion classic Indo-Chinese wok-tossed noodles with shredded vegetables.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Veg Noodles (Half)" data-price="₹50" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Noodles (Full)</h3>
+              <span class="menu-item-price">₹100</span>
+            </div>
+            
+            <p class="menu-item-desc">Full portion classic Indo-Chinese wok-tossed noodles with shredded vegetables.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Veg Noodles (Full)" data-price="₹100" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Schzewan Noodles (Half)</h3>
+              <span class="menu-item-price">₹60</span>
+            </div>
+            
+            <p class="menu-item-desc">Half portion fiery wok-tossed noodles glazed with hot Schezwan chilli paste.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Veg Schzewan Noodles (Half)" data-price="₹60" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Schzewan Noodles (Full)</h3>
+              <span class="menu-item-price">₹119</span>
+            </div>
+            
+            <p class="menu-item-desc">Full portion fiery wok-tossed noodles glazed with hot Schezwan chilli paste.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Veg Schzewan Noodles (Full)" data-price="₹119" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Paneer Noodles (Half)</h3>
+              <span class="menu-item-price">₹75</span>
+            </div>
+            
+            <p class="menu-item-desc">Half portion stir-fried noodles tossed with golden paneer cubes and soy sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Paneer Noodles (Half)" data-price="₹75" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Paneer Noodles (Full)</h3>
+              <span class="menu-item-price">₹129</span>
+            </div>
+            
+            <p class="menu-item-desc">Full portion stir-fried noodles tossed with golden paneer cubes and soy sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Paneer Noodles (Full)" data-price="₹129" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Paneer Schzewan Noodles (Half)</h3>
+              <span class="menu-item-price">₹80</span>
+            </div>
+            
+            <p class="menu-item-desc">Half portion spicy noodles cooked with soft paneer cubes and hot Schezwan sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Paneer Schzewan Noodles (Half)" data-price="₹80" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Paneer Schzewan Noodles (Full)</h3>
+              <span class="menu-item-price">₹139</span>
+            </div>
+            
+            <p class="menu-item-desc">Full portion spicy noodles cooked with soft paneer cubes and hot Schezwan sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Paneer Schzewan Noodles (Full)" data-price="₹139" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">White Sauce Chicken Pasta</h3>
+              <span class="menu-item-price">₹129</span>
+            </div>
+            
+            <p class="menu-item-desc">Tender penne pasta and juicy chicken chunks cooked in a rich, creamy white cheese sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="White Sauce Chicken Pasta" data-price="₹129" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Red Sauce Chicken Pasta</h3>
+              <span class="menu-item-price">₹129</span>
+            </div>
+            
+            <p class="menu-item-desc">Penne pasta and chicken tossed in a spicy, slow-simmered tomato basil marinara sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Red Sauce Chicken Pasta" data-price="₹129" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">White Sauce Pasta</h3>
+              <span class="menu-item-price">₹119</span>
+            </div>
+            
+            <p class="menu-item-desc">Fresh penne pasta tossed in a velvety, buttery cream sauce infused with Italian herbs.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="White Sauce Pasta" data-price="₹119" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Red Sauce Pasta</h3>
+              <span class="menu-item-price">₹119</span>
+            </div>
+            
+            <p class="menu-item-desc">Penne pasta tossed in a robust, tangy, and spicy Italian tomato herb sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Red Sauce Pasta" data-price="₹119" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="rolls-wraps">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Egg Roll</h3>
+              <span class="menu-item-price">₹55</span>
+            </div>
+            
+            <p class="menu-item-desc">Golden paratha wrap layered with a fried egg, fresh onions, and lime.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Egg Roll" data-price="₹55" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="rolls-wraps">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Double Egg Roll</h3>
+              <span class="menu-item-price">₹65</span>
+            </div>
+            
+            <p class="menu-item-desc">Flaky flatbread roll stuffed with two fried eggs, onions, and tangy sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Double Egg Roll" data-price="₹65" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="rolls-wraps">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chicken Egg Roll</h3>
+              <span class="menu-item-price">₹80</span>
+            </div>
+            
+              <div style="margin-bottom: 0.4rem;"><span style="font-size: 0.6rem; background: rgba(255, 170, 0, 0.15); color: var(--accent-gold); border: 1px solid rgba(255, 170, 0, 0.3); padding: 0.15rem 0.4rem; border-radius: 4px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: inline-block;">★ Bestseller</span></div>
+            
+            <p class="menu-item-desc">Roll packed with tender spiced chicken, egg layer, onions, and house sauces.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chicken Egg Roll" data-price="₹80" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="rolls-wraps">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Double Egg Chicken Roll</h3>
+              <span class="menu-item-price">₹100</span>
+            </div>
+            
+              <div style="margin-bottom: 0.4rem;"><span style="font-size: 0.6rem; background: rgba(255, 170, 0, 0.15); color: var(--accent-gold); border: 1px solid rgba(255, 170, 0, 0.3); padding: 0.15rem 0.4rem; border-radius: 4px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: inline-block;">★ Bestseller</span></div>
+            
+            <p class="menu-item-desc">Double egg layer paratha filled with seasoned crispy chicken chunks.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Double Egg Chicken Roll" data-price="₹100" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="rolls-wraps">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Paneer Egg Roll</h3>
+              <span class="menu-item-price">₹80</span>
+            </div>
+            
+            <p class="menu-item-desc">Flatbread roll wrapped with marinated paneer, egg layer, and spices.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Paneer Egg Roll" data-price="₹80" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="rolls-wraps">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Paneer Roll</h3>
+              <span class="menu-item-price">₹75</span>
+            </div>
+            
+            <p class="menu-item-desc">Wok-tossed paneer cubes rolled with onions, spices, and mint chutney.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Paneer Roll" data-price="₹75" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="rolls-wraps">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Roll</h3>
+              <span class="menu-item-price">₹50</span>
+            </div>
+            
+            <p class="menu-item-desc">Wok-tossed seasoned vegetables inside a soft, flaky paratha wrap.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Veg Roll" data-price="₹50" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="rolls-wraps">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Thai Spicy Chicken Roll</h3>
+              <span class="menu-item-price">₹119</span>
+            </div>
+            
+            <p class="menu-item-desc">Zinger roll packed with crispy chicken strips and sweet-hot Thai sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Thai Spicy Chicken Roll" data-price="₹119" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="rolls-wraps">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Indian Tandoori Chicken Roll</h3>
+              <span class="menu-item-price">₹119</span>
+            </div>
+            
+            <p class="menu-item-desc">Roll loaded with chicken tikka chunks and rich tandoori mayonnaise glaze.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Indian Tandoori Chicken Roll" data-price="₹119" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="rolls-wraps">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Classic Chicken Roll</h3>
+              <span class="menu-item-price">₹109</span>
+            </div>
+            
+            <p class="menu-item-desc">Traditional spiced chicken roll wraps with fresh onion slices and lime.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Classic Chicken Roll" data-price="₹109" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="rolls-wraps">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Double Chicken Roll</h3>
+              <span class="menu-item-price">₹149</span>
+            </div>
+            
+            <p class="menu-item-desc">Extra-loaded roll packed with double portion of seasoned chicken chunks.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Double Chicken Roll" data-price="₹149" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="rolls-wraps">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Indian Spicy Veg Roll</h3>
+              <span class="menu-item-price">₹99</span>
+            </div>
+            
+            <p class="menu-item-desc">Wrap loaded with spiced mixed veg fingers and spicy mint chutney.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Indian Spicy Veg Roll" data-price="₹99" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="rolls-wraps">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Tandoori Veg Roll</h3>
+              <span class="menu-item-price">₹109</span>
+            </div>
+            
+            <p class="menu-item-desc">Roll filled with mixed vegetables glazed with rich tandoori mayo sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Tandoori Veg Roll" data-price="₹109" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="rolls-wraps">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Classic Paneer Roll</h3>
+              <span class="menu-item-price">₹119</span>
+            </div>
+            
+            <p class="menu-item-desc">Flaky paratha loaded with tandoori paneer slices and spices.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Classic Paneer Roll" data-price="₹119" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="rolls-wraps">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Crispy Chicken Wrap</h3>
+              <span class="menu-item-price">₹129</span>
+            </div>
+            
+            <p class="menu-item-desc">Crispy chicken strips, shredded lettuce, and rich garlic butter wraps.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Crispy Chicken Wrap" data-price="₹129" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="rolls-wraps">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Italian Chicken Wrap</h3>
+              <span class="menu-item-price">₹139</span>
+            </div>
+            
+            <p class="menu-item-desc">Wrap loaded with chicken popcorn, tomatoes, olives, and pizza-herb mayo.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Italian Chicken Wrap" data-price="₹139" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="rolls-wraps">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Spicy Paneer Wrap</h3>
+              <span class="menu-item-price">₹129</span>
+            </div>
+            
+            <p class="menu-item-desc">Soft paneer cubes tossed in tandoori spices and wrapped with fresh onions.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Spicy Paneer Wrap" data-price="₹129" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="rolls-wraps">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Crispy Vegi Wrap</h3>
+              <span class="menu-item-price">₹119</span>
+            </div>
+            
+            <p class="menu-item-desc">Crispy potato-veg patty, fresh shredded lettuce, onions, and garlic mayo.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Crispy Vegi Wrap" data-price="₹119" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chicken Steamed Momo</h3>
+              <span class="menu-item-price">₹99</span>
+            </div>
+            
+            <p class="menu-item-desc">8 Pcs. Freshly steamed momos packed with minced chicken and green onion spices.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chicken Steamed Momo" data-price="₹99" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chicken Fried Momo</h3>
+              <span class="menu-item-price">₹109</span>
+            </div>
+            
+            <p class="menu-item-desc">8 Pcs. Crispy deep-fried chicken momos served with hot garlic-chilli chutney.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chicken Fried Momo" data-price="₹109" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chicken Crispy Momo</h3>
+              <span class="menu-item-price">₹129</span>
+            </div>
+            
+              <div style="margin-bottom: 0.4rem;"><span style="font-size: 0.6rem; background: rgba(255, 170, 0, 0.15); color: var(--accent-gold); border: 1px solid rgba(255, 170, 0, 0.3); padding: 0.15rem 0.4rem; border-radius: 4px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: inline-block;">★ Bestseller</span></div>
+            
+            <p class="menu-item-desc">8 Pcs. Crispy breaded chicken momos served with spicy Schezwan dip.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chicken Crispy Momo" data-price="₹129" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Steamed Momo</h3>
+              <span class="menu-item-price">₹70</span>
+            </div>
+            
+            <p class="menu-item-desc">8 Pcs. Soft steamed wheat momos filled with fresh minced garden vegetables.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Veg Steamed Momo" data-price="₹70" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Fried Momo</h3>
+              <span class="menu-item-price">₹80</span>
+            </div>
+            
+            <p class="menu-item-desc">8 Pcs. Deep-fried vegetable momos served with signature dip.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Veg Fried Momo" data-price="₹80" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Crispy Momo</h3>
+              <span class="menu-item-price">₹99</span>
+            </div>
+            
+            <p class="menu-item-desc">8 Pcs. Double-crusted crispy fried vegetable momos.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Veg Crispy Momo" data-price="₹99" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Paneer Steamed Momo</h3>
+              <span class="menu-item-price">₹80</span>
+            </div>
+            
+            <p class="menu-item-desc">8 Pcs. Steamed wheat momos filled with fresh minced paneer and herbs.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Paneer Steamed Momo" data-price="₹80" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Paneer Fried Momo</h3>
+              <span class="menu-item-price">₹90</span>
+            </div>
+            
+            <p class="menu-item-desc">8 Pcs. Golden-fried paneer momos served with schezwan dip.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Paneer Fried Momo" data-price="₹90" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Paneer Crispy Momo</h3>
+              <span class="menu-item-price">₹129</span>
+            </div>
+            
+            <p class="menu-item-desc">8 Pcs. Paneer filled momos deep-fried with crispy batter crumbs.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Paneer Crispy Momo" data-price="₹129" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chicken Grill Sandwich</h3>
+              <span class="menu-item-price">₹109</span>
+            </div>
+            
+            <p class="menu-item-desc">Toasted sandwich stuffed with shredded chicken, black pepper, and mayo.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chicken Grill Sandwich" data-price="₹109" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Spicy Chicken Sandwich</h3>
+              <span class="menu-item-price">₹119</span>
+            </div>
+            
+            <p class="menu-item-desc">Grilled sandwich packed with spicy peri-peri chicken chunks and cheese.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Spicy Chicken Sandwich" data-price="₹119" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Italian Chicken Sandwich</h3>
+              <span class="menu-item-price">₹129</span>
+            </div>
+            
+            <p class="menu-item-desc">Sandwich loaded with chicken bites, pizza sauce, olives, and mozzarella.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Italian Chicken Sandwich" data-price="₹129" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Grill Sandwich</h3>
+              <span class="menu-item-price">₹89</span>
+            </div>
+            
+            <p class="menu-item-desc">Classic grilled sandwich filled with potato slice, tomato, onion, and spices.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Veg Grill Sandwich" data-price="₹89" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Paneer Grill Sandwich</h3>
+              <span class="menu-item-price">₹99</span>
+            </div>
+            
+            <p class="menu-item-desc">Fresh sandwich grilled with cheese, spiced paneer cubes, and green chutney.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Paneer Grill Sandwich" data-price="₹99" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Cheese Grill Sandwich</h3>
+              <span class="menu-item-price">₹99</span>
+            </div>
+            
+            <p class="menu-item-desc">Toasted sandwich loaded with extra processed cheese and classic butter toast.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Cheese Grill Sandwich" data-price="₹99" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">French Fries</h3>
+              <span class="menu-item-price">₹49</span>
+            </div>
+            
+            <p class="menu-item-desc">Crispy golden-fried classic potato fingers salted to perfection.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="French Fries" data-price="₹49" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Perry Perry Fries</h3>
+              <span class="menu-item-price">₹59</span>
+            </div>
+            
+            <p class="menu-item-desc">Classic golden fries tossed with spicy, tangy peri-peri seasoning.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Perry Perry Fries" data-price="₹59" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Cheese Perry Perry Fries</h3>
+              <span class="menu-item-price">₹79</span>
+            </div>
+            
+            <p class="menu-item-desc">Spicy peri-peri fries smothered in rich, warm liquid cheddar cheese sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Cheese Perry Perry Fries" data-price="₹79" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Cheese Garlic Bread</h3>
+              <span class="menu-item-price">₹109</span>
+            </div>
+            
+            <p class="menu-item-desc">Toasted sliced bread rubbed with garlic butter and loaded with gooey melted cheese.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Cheese Garlic Bread" data-price="₹109" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Crispy Corn Chill</h3>
+              <span class="menu-item-price">₹119</span>
+            </div>
+            
+            <p class="menu-item-desc">Crunchy batter-fried sweet corn kernels tossed with fresh chillies, onions, and spices.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Crispy Corn Chill" data-price="₹119" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Strips</h3>
+              <span class="menu-item-price">₹119</span>
+            </div>
+            
+            <p class="menu-item-desc">8 Pcs. Crispy deep-fried seasoned vegetable fingers served with a tasty dipping sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Veg Strips" data-price="₹119" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Smiley</h3>
+              <span class="menu-item-price">₹119</span>
+            </div>
+            
+            <p class="menu-item-desc">8 Pcs. Golden-fried crispy potato smiley faces served with sweet tomato ketchup.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Veg Smiley" data-price="₹119" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="momos-sandwiches">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Spring Roll</h3>
+              <span class="menu-item-price">₹199</span>
+            </div>
+            
+            <p class="menu-item-desc">8 Pcs. Crispy golden pastry sheets wrapped around seasoned stir-fried vegetables.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Veg Spring Roll" data-price="₹199" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Crispy Chicken Maggi</h3>
+              <span class="menu-item-price">₹100</span>
+            </div>
+            
+              <div style="margin-bottom: 0.4rem;"><span style="font-size: 0.6rem; background: rgba(255, 170, 0, 0.15); color: var(--accent-gold); border: 1px solid rgba(255, 170, 0, 0.3); padding: 0.15rem 0.4rem; border-radius: 4px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: inline-block;">★ Bestseller</span></div>
+            
+            <p class="menu-item-desc">Everyone&#39;s favorite instant noodles tossed with crispy chicken pieces and spices.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Crispy Chicken Maggi" data-price="₹100" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Crispy Chicken &amp; Egg Maggi</h3>
+              <span class="menu-item-price">₹110</span>
+            </div>
+            
+            <p class="menu-item-desc">Maggi cooked with scrambled egg, crispy chicken pieces, and masala.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Crispy Chicken &amp; Egg Maggi" data-price="₹110" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Egg Maggi</h3>
+              <span class="menu-item-price">₹65</span>
+            </div>
+            
+            <p class="menu-item-desc">Wok-cooked instant noodles scrambled with seasoned egg batter.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-nonveg">Non-Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Egg Maggi" data-price="₹65" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Maggi</h3>
+              <span class="menu-item-price">₹50</span>
+            </div>
+            
+            <p class="menu-item-desc">Classic masala noodles cooked with fresh green peas, carrots, and onions.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Veg Maggi" data-price="₹50" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Butter Maggi</h3>
+              <span class="menu-item-price">₹60</span>
+            </div>
+            
+            <p class="menu-item-desc">Masala noodles cooked with extra butter and fresh chopped coriander.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Veg Butter Maggi" data-price="₹60" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="maggi-noodles">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Cheese Maggi</h3>
+              <span class="menu-item-price">₹80</span>
+            </div>
+            
+            <p class="menu-item-desc">Maggi noodles cooked with butter, vegetables, and topped with processed cheese.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Veg Cheese Maggi" data-price="₹80" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chocolate Shake</h3>
+              <span class="menu-item-price">₹99</span>
+            </div>
+            
+            <p class="menu-item-desc">Thick, creamy blend of dark chocolate syrup, ice cream, and chilled milk.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chocolate Shake" data-price="₹99" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Strawberry Shake</h3>
+              <span class="menu-item-price">₹89</span>
+            </div>
+            
+            <p class="menu-item-desc">Creamy shake blended with sweet strawberry crush and vanilla ice cream.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Strawberry Shake" data-price="₹89" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Pineapple Shake</h3>
+              <span class="menu-item-price">₹89</span>
+            </div>
+            
+            <p class="menu-item-desc">Creamy shake blended with pineapple pulp and milk.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Pineapple Shake" data-price="₹89" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Blueberry Shake</h3>
+              <span class="menu-item-price">₹109</span>
+            </div>
+            
+            <p class="menu-item-desc">Thick premium shake blended with imported sweet blueberry sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Blueberry Shake" data-price="₹109" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Blackcurrant Shake</h3>
+              <span class="menu-item-price">₹99</span>
+            </div>
+            
+            <p class="menu-item-desc">Rich shake with a tangy-sweet blackcurrant berry sauce blend.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Blackcurrant Shake" data-price="₹99" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Mango Shake</h3>
+              <span class="menu-item-price">₹80</span>
+            </div>
+            
+            <p class="menu-item-desc">Delicious seasonal mango shake blended with fresh alphonso mango pulp.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Mango Shake" data-price="₹80" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Oreo Shake</h3>
+              <span class="menu-item-price">₹109</span>
+            </div>
+            
+              <div style="margin-bottom: 0.4rem;"><span style="font-size: 0.6rem; background: rgba(255, 170, 0, 0.15); color: var(--accent-gold); border: 1px solid rgba(255, 170, 0, 0.3); padding: 0.15rem 0.4rem; border-radius: 4px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: inline-block;">★ Bestseller</span></div>
+            
+            <p class="menu-item-desc">Thick, creamy shake blended with Oreo cookies, vanilla ice cream, and chocolate syrup.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Oreo Shake" data-price="₹109" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Kit Kat Shake</h3>
+              <span class="menu-item-price">₹119</span>
+            </div>
+            
+            <p class="menu-item-desc">Gourmet milkshake blended with KitKat chocolate bars and whipped cream.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Kit Kat Shake" data-price="₹119" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Cold Coffee</h3>
+              <span class="menu-item-price">₹70</span>
+            </div>
+            
+            <p class="menu-item-desc">Rich espresso shot blended with chilled milk and ice.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Cold Coffee" data-price="₹70" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Cold Coffee &amp; Ice Cream</h3>
+              <span class="menu-item-price">₹89</span>
+            </div>
+            
+            <p class="menu-item-desc">Rich espresso blended with milk and vanilla ice cream, topped with cocoa.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Cold Coffee &amp; Ice Cream" data-price="₹89" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Virgin Mohito</h3>
+              <span class="menu-item-price">₹89</span>
+            </div>
+            
+            <p class="menu-item-desc">Fizzy lime and fresh mint leaves muddled with sugar syrup and club soda.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Virgin Mohito" data-price="₹89" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Blue Lagoon</h3>
+              <span class="menu-item-price">₹89</span>
+            </div>
+            
+            <p class="menu-item-desc">Refreshing blue curaçao mocktail mixed with lemon soda and ice.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Blue Lagoon" data-price="₹89" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Cappuccino</h3>
+              <span class="menu-item-price">₹79</span>
+            </div>
+            
+            <p class="menu-item-desc">Hot espresso topped with a deep, creamy layer of steamed milk foam.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Cappuccino" data-price="₹79" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Flat white</h3>
+              <span class="menu-item-price">₹99</span>
+            </div>
+            
+            <p class="menu-item-desc">Smooth espresso shot poured over velvety, warm micro-foamed milk.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Flat white" data-price="₹99" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Mocha</h3>
+              <span class="menu-item-price">₹109</span>
+            </div>
+            
+            <p class="menu-item-desc">Hot coffee blended with rich chocolate fudge and steamed milk.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Mocha" data-price="₹109" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Latte</h3>
+              <span class="menu-item-price">₹99</span>
+            </div>
+            
+            <p class="menu-item-desc">Milky hot coffee featuring a single espresso shot and warm milk.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Latte" data-price="₹99" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Classic Coffee</h3>
+              <span class="menu-item-price">₹49</span>
+            </div>
+            
+            <p class="menu-item-desc">Classic hot milk coffee brewed to standard Patna lounge style.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Classic Coffee" data-price="₹49" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Lemon Tea</h3>
+              <span class="menu-item-price">₹29</span>
+            </div>
+            
+            <p class="menu-item-desc">Warm black tea brewed with fresh lemon juice and honey.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Lemon Tea" data-price="₹29" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Espresso shot</h3>
+              <span class="menu-item-price">₹49</span>
+            </div>
+            
+            <p class="menu-item-desc">Intense, concentrated shot of premium dark-roasted coffee bean.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Espresso shot" data-price="₹49" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Americano</h3>
+              <span class="menu-item-price">₹79</span>
+            </div>
+            
+            <p class="menu-item-desc">Rich hot espresso shot diluted with hot water for clean flavor.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Americano" data-price="₹79" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chocolate Ice Cream</h3>
+              <span class="menu-item-price">₹70</span>
+            </div>
+            
+            <p class="menu-item-desc">2 Scoops. Rich premium chocolate ice cream cups.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Chocolate Ice Cream" data-price="₹70" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Strawberry Ice Cream</h3>
+              <span class="menu-item-price">₹70</span>
+            </div>
+            
+            <p class="menu-item-desc">2 Scoops. Creamy pink strawberry ice cream cups.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Strawberry Ice Cream" data-price="₹70" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Mango Ice Cream</h3>
+              <span class="menu-item-price">₹70</span>
+            </div>
+            
+            <p class="menu-item-desc">2 Scoops. Sweet mango pulp flavored ice cream cups.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Mango Ice Cream" data-price="₹70" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Blackcurrant Ice Cream</h3>
+              <span class="menu-item-price">₹70</span>
+            </div>
+            
+            <p class="menu-item-desc">2 Scoops. Sweet blackcurrant berry flavored ice cream cups.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Blackcurrant Ice Cream" data-price="₹70" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Pistachio Ice Cream</h3>
+              <span class="menu-item-price">₹70</span>
+            </div>
+            
+            <p class="menu-item-desc">2 Scoops. Premium pistachio nut flavored ice cream cups.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Pistachio Ice Cream" data-price="₹70" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Tooty Fruity Ice Cream</h3>
+              <span class="menu-item-price">₹70</span>
+            </div>
+            
+            <p class="menu-item-desc">2 Scoops. Ice cream cups loaded with sweet glazed tooty-fruity cubes.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Tooty Fruity Ice Cream" data-price="₹70" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">American Nuts Ice Cream</h3>
+              <span class="menu-item-price">₹70</span>
+            </div>
+            
+            <p class="menu-item-desc">2 Scoops. Rich nut-cream ice cream filled with almonds and cashews.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="American Nuts Ice Cream" data-price="₹70" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Blind Love Ice Cream</h3>
+              <span class="menu-item-price">₹70</span>
+            </div>
+            
+            <p class="menu-item-desc">2 Scoops. Signature sweet berry ice cream scoops.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Blind Love Ice Cream" data-price="₹70" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="beverages-desserts">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Hot Chocolate Lava Brownie</h3>
+              <span class="menu-item-price">₹99</span>
+            </div>
+            
+              <div style="margin-bottom: 0.4rem;"><span style="font-size: 0.6rem; background: rgba(255, 170, 0, 0.15); color: var(--accent-gold); border: 1px solid rgba(255, 170, 0, 0.3); padding: 0.15rem 0.4rem; border-radius: 4px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: inline-block;">★ Bestseller</span></div>
+            
+            <p class="menu-item-desc">Gooey chocolate fudge brownie cup topped with heavy chocolate chips and lava sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge badge-veg">Veg</span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="Hot Chocolate Lava Brownie" data-price="₹99" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      
+    </div>
+  </section>
+
+  <!-- --- SCANNED MENU CARD GALLERY --- -->
+  <section class="section menu-print-banner scroll-reveal reveal-float-up">
+    <div class="section-header">
+      <h2>Printed Menu Cards</h2>
+      <p>Click on any page below to expand the full printed menu and check additional items.</p>
+    </div>
+
+    <div class="menu-print-grid">
+      <div class="menu-print-card glass-panel tilt-card scroll-reveal reveal-tilt-left delay-1" onclick="openMenuModal('/assets/images/menu-page-1.png')">
+        <img src="assets/images/menu-page-1.png" class="tilt-3d-layer" alt="Menu Page 1 - Chinese, Rolls, Noodles">
+        <div class="tilt-3d-layer" style="padding: 1rem; font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;">Chinese & Noodles</div>
+      </div>
+      <div class="menu-print-card glass-panel tilt-card scroll-reveal reveal-tilt-right delay-2" onclick="openMenuModal('/assets/images/menu-page-2.png')">
+        <img src="assets/images/menu-page-2.png" class="tilt-3d-layer" alt="Menu Page 2 - Snacks, Pasta, Zinger Rolls">
+        <div class="tilt-3d-layer" style="padding: 1rem; font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;">Snacks, Pasta & Zinger</div>
+      </div>
+      <div class="menu-print-card glass-panel tilt-card scroll-reveal reveal-tilt-left delay-3" onclick="openMenuModal('/assets/images/menu-page-3.png')">
+        <img src="assets/images/menu-page-3.png" class="tilt-3d-layer" alt="Menu Page 3 - Shakes, Beverages, Ice Cream">
+        <div class="tilt-3d-layer" style="padding: 1rem; font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;">Beverages & Shakes</div>
+      </div>
+      <div class="menu-print-card glass-panel tilt-card scroll-reveal reveal-tilt-right delay-4" onclick="openMenuModal('/assets/images/menu-page-4.png')">
+        <img src="assets/images/menu-page-4.png" class="tilt-3d-layer" alt="Menu Page 4 - Momos, Wraps, Sandwich, Maggi">
+        <div class="tilt-3d-layer" style="padding: 1rem; font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;">Momos & Maggi</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- --- MODAL LIGHTBOX FOR MENU CARDS --- -->
+<div class="modal" id="menu-modal" onclick="closeMenuModal()">
+  <span class="modal-close" onclick="closeMenuModal()">&times;</span>
+  <img class="modal-content" id="modal-img" src="" alt="Menu Enlarged">
+</div>
+
+  <!-- --- FOOTER --- -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="logo" style="margin-bottom: 1rem;">
+          <div class="logo-icon" style="padding: 2px;">
+            <img src="assets/images/logo.png" alt="CHICK'N'BUN'S Logo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%; background: white;">
+          </div>
+          CHICK'N'BUN'S
+        </div>
+        <p>Serving premium comfort street food with high-fidelity aesthetics on the banks of Ganga near Kangan Ghat.</p>
+        <div class="social-links">
+          <a href="https://instagram.com/chick_n_buns" target="_blank" class="social-icon">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>Sitemap</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Explore Menu</a></li>
+          <li><a href="gallery.html">Photo Gallery</a></li>
+          <li><a href="contact.html">Location & Contact</a></li>
+          <li><a href="support.html">Owner Support</a></li>
+          <li><a href="admin.html">Admin Panel</a></li>
+          <li><a href="developers.html">Developers Credits</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Contact Us</h3>
+        <ul class="footer-contact-info">
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <span>Near Kangan Ghat, Banks of Ganga River, Patna, Bihar 800008</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            <a href="tel:+919801351304">+91 98013 51304</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm3.3 15.3L11 13V7h1.5v5.25l3.5 2.1-.7 1.25z"/></svg>
+            <span>11:00 AM - 11:00 PM Daily</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 CHICK'N'BUN'S. All Rights Reserved.</p>
+      <p>Elevated by <a href="developers.html" style="color: var(--accent-gold); text-decoration: underline; font-weight: 700;">Zephyr Devs</a></p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/cart.js"></script>
+
+  <!-- Dynamic Loader Fadeout Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const loader = document.getElementById('page-loader');
+      const bar = document.getElementById('loader-bar');
+      
+      // Simulate loading state progress
+      let progress = 0;
+      const interval = setInterval(() => {
+        progress += Math.random() * 20;
+        if (progress >= 100) {
+          progress = 100;
+          clearInterval(interval);
+          
+          // Complete load
+          setTimeout(() => {
+            loader.style.opacity = '0';
+            loader.style.visibility = 'hidden';
+          }, 300);
+        }
+        bar.style.width = `${progress}%`;
+      }, 50);
+
+      window.addEventListener('load', () => {
+        clearInterval(interval);
+        bar.style.width = '100%';
+        setTimeout(() => {
+          loader.style.opacity = '0';
+          loader.style.visibility = 'hidden';
+        }, 200);
+      });
+    });
+  </script>
+</body>
+</html>
+
+
+<!-- --- PAGE SPECIFIC JAVASCRIPT LOGIC --- -->
+<script>
+  // 1. Category Filter Tabs Logic
+  document.querySelectorAll('.category-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      // Toggle Active Tab class
+      document.querySelector('.category-tab.active').classList.remove('active');
+      tab.classList.add('active');
+      
+      const category = tab.getAttribute('data-category');
+      const cards = document.querySelectorAll('.menu-item-card');
+      
+      cards.forEach(card => {
+        const cardCategory = card.getAttribute('data-item-category');
+        if (category === 'all' || cardCategory === category) {
+          card.classList.remove('hidden');
+          card.classList.add('visible');
+        } else {
+          card.classList.remove('visible');
+          card.classList.add('hidden');
+        }
+      });
+    });
+  });
+
+  // Helper: Initialize Tilt on cards
+  function initializeTilt() {
+    const tiltCards = document.querySelectorAll('.tilt-card');
+    tiltCards.forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        if (window.matchMedia('(hover: none)').matches) return;
+        const cardRect = card.getBoundingClientRect();
+        const x = (e.clientX - cardRect.left) / cardRect.width - 0.5;
+        const y = (e.clientY - cardRect.top) / cardRect.height - 0.5;
+        card.style.transform = `perspective(1000px) rotateX(${(y * -15).toFixed(2)}deg) rotateY(${(x * 15).toFixed(2)}deg) translateY(-8px) scale3d(1.02, 1.02, 1.02)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0) scale3d(1, 1, 1)';
+      });
+    });
+  }
+  
+  initializeTilt();
+
+  // 2. Scanned Menu Lightbox/Modal Functions
+  function openMenuModal(src) {
+    const modal = document.getElementById('menu-modal');
+    const modalImg = document.getElementById('modal-img');
+    modal.style.display = 'flex';
+    modalImg.src = src;
+    document.body.style.overflow = 'hidden'; // Stop scrolling
+  }
+
+  function closeMenuModal() {
+    const modal = document.getElementById('menu-modal');
+    const modalImg = document.getElementById('modal-img');
+    modal.style.display = 'none';
+    modalImg.src = '';
+    document.body.style.overflow = 'auto'; // Resume scrolling
+  }
+</script>

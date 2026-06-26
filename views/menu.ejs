@@ -1,0 +1,211 @@
+<%- include('partials/header', { title: "Digital Menu | CHICK'N'BUN'S Patna | Best Cafe near Kangan Ghat", description: "Explore the CHICK'N'BUN'S interactive menu. From signature crispy chicken cheese burgers and cheese burst pizzas to rolls, momos, Maggi, and custom milkshakes." }) %>
+
+<style>
+  /* Unique modal style for printed menu zoom-in */
+  .modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(5, 6, 9, 0.95);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    backdrop-filter: blur(10px);
+  }
+  
+  .modal-content {
+    max-width: 90%;
+    max-height: 90vh;
+    border-radius: 12px;
+    box-shadow: 0 0 50px rgba(255, 170, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    object-fit: contain;
+  }
+  
+  .modal-close {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    font-size: 2rem;
+    color: #fff;
+    cursor: pointer;
+    font-family: sans-serif;
+    transition: var(--transition-fast);
+  }
+  
+  .modal-close:hover {
+    color: var(--accent-gold);
+  }
+  
+  /* Menu filter grid animation states */
+  .menu-item-card {
+    transition: opacity 0.4s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  
+  .menu-item-card.hidden {
+    display: none;
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  
+  .menu-item-card.visible {
+    display: flex;
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+</style>
+
+<!-- --- MENU HEADER --- -->
+<main>
+  <section class="menu-header-section section scroll-reveal reveal-float-up">
+    <div class="hero-tag">Interactive Digital Menu</div>
+    <h1 class="text-gradient" style="font-size: 3rem; margin-bottom: 1rem;">The Weightless Lounge Menu</h1>
+    <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">
+      Filter through our category switcher. Indulge in crispy burgers, oven-fresh pizzas, spicy momos, wraps, sandwiches, Maggi, and loaded shakes.
+    </p>
+
+    <!-- Category Filter Tabs -->
+    <div class="menu-categories">
+      <button class="category-tab active" data-category="all">Show All</button>
+      <button class="category-tab" data-category="burgers-pizzas">Burgers & Pizzas</button>
+      <button class="category-tab" data-category="rolls-wraps">Rolls & Wraps</button>
+      <button class="category-tab" data-category="momos-sandwiches">Momos & Sandwiches</button>
+      <button class="category-tab" data-category="maggi-noodles">Maggi & Noodles</button>
+      <button class="category-tab" data-category="beverages-desserts">Beverages & Shakes</button>
+    </div>
+  </section>
+
+  <!-- --- DIGITAL MENU GRID (Server-Side Rendered) --- -->
+  <section class="section" style="padding-top: 0;">
+    <div class="menu-grid" id="menu-grid">
+      <% 
+      if (typeof menuItems !== 'undefined') {
+        menuItems.forEach(item => {
+      %>
+        <div class="menu-item-card glass-panel tilt-card visible" data-item-category="<%= item.category %>">
+          <div class="menu-item-details tilt-3d-layer">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title"><%= item.name %></h3>
+              <span class="menu-item-price"><%= item.price %></span>
+            </div>
+            <% if (item.isBestseller) { %>
+              <div style="margin-bottom: 0.4rem;"><span style="font-size: 0.6rem; background: rgba(255, 170, 0, 0.15); color: var(--accent-gold); border: 1px solid rgba(255, 170, 0, 0.3); padding: 0.15rem 0.4rem; border-radius: 4px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: inline-block;">★ Bestseller</span></div>
+            <% } %>
+            <p class="menu-item-desc"><%= item.description %></p>
+            <div class="menu-item-footer">
+              <span class="menu-item-badge <%= item.badge === 'Veg' ? 'badge-veg' : 'badge-nonveg' %>"><%= item.badge %></span>
+              <button class="menu-order-btn add-to-cart-btn" data-name="<%= item.name %>" data-price="<%= item.price %>" data-image="assets/images/logo.png">
+                Add<span class="hide-mobile"> to Cart</span>
+                <svg class="hide-mobile" viewBox="0 0 24 24" style="margin-left: 0.3rem;"><path d="M11 9h2V6h3V4h-3V1h-2v3H8v2h3v3zm-4 9c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.86-7.01L19.42 4l-3.86 7H8.53L4.27 2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      <% 
+        });
+      }
+      %>
+    </div>
+  </section>
+
+  <!-- --- SCANNED MENU CARD GALLERY --- -->
+  <section class="section menu-print-banner scroll-reveal reveal-float-up">
+    <div class="section-header">
+      <h2>Printed Menu Cards</h2>
+      <p>Click on any page below to expand the full printed menu and check additional items.</p>
+    </div>
+
+    <div class="menu-print-grid">
+      <div class="menu-print-card glass-panel tilt-card scroll-reveal reveal-tilt-left delay-1" onclick="openMenuModal('/assets/images/menu-page-1.png')">
+        <img src="/assets/images/menu-page-1.png" class="tilt-3d-layer" alt="Menu Page 1 - Chinese, Rolls, Noodles">
+        <div class="tilt-3d-layer" style="padding: 1rem; font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;">Chinese & Noodles</div>
+      </div>
+      <div class="menu-print-card glass-panel tilt-card scroll-reveal reveal-tilt-right delay-2" onclick="openMenuModal('/assets/images/menu-page-2.png')">
+        <img src="/assets/images/menu-page-2.png" class="tilt-3d-layer" alt="Menu Page 2 - Snacks, Pasta, Zinger Rolls">
+        <div class="tilt-3d-layer" style="padding: 1rem; font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;">Snacks, Pasta & Zinger</div>
+      </div>
+      <div class="menu-print-card glass-panel tilt-card scroll-reveal reveal-tilt-left delay-3" onclick="openMenuModal('/assets/images/menu-page-3.png')">
+        <img src="/assets/images/menu-page-3.png" class="tilt-3d-layer" alt="Menu Page 3 - Shakes, Beverages, Ice Cream">
+        <div class="tilt-3d-layer" style="padding: 1rem; font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;">Beverages & Shakes</div>
+      </div>
+      <div class="menu-print-card glass-panel tilt-card scroll-reveal reveal-tilt-right delay-4" onclick="openMenuModal('/assets/images/menu-page-4.png')">
+        <img src="/assets/images/menu-page-4.png" class="tilt-3d-layer" alt="Menu Page 4 - Momos, Wraps, Sandwich, Maggi">
+        <div class="tilt-3d-layer" style="padding: 1rem; font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em;">Momos & Maggi</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- --- MODAL LIGHTBOX FOR MENU CARDS --- -->
+<div class="modal" id="menu-modal" onclick="closeMenuModal()">
+  <span class="modal-close" onclick="closeMenuModal()">&times;</span>
+  <img class="modal-content" id="modal-img" src="" alt="Menu Enlarged">
+</div>
+
+<%- include('partials/footer') %>
+
+<!-- --- PAGE SPECIFIC JAVASCRIPT LOGIC --- -->
+<script>
+  // 1. Category Filter Tabs Logic
+  document.querySelectorAll('.category-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      // Toggle Active Tab class
+      document.querySelector('.category-tab.active').classList.remove('active');
+      tab.classList.add('active');
+      
+      const category = tab.getAttribute('data-category');
+      const cards = document.querySelectorAll('.menu-item-card');
+      
+      cards.forEach(card => {
+        const cardCategory = card.getAttribute('data-item-category');
+        if (category === 'all' || cardCategory === category) {
+          card.classList.remove('hidden');
+          card.classList.add('visible');
+        } else {
+          card.classList.remove('visible');
+          card.classList.add('hidden');
+        }
+      });
+    });
+  });
+
+  // Helper: Initialize Tilt on cards
+  function initializeTilt() {
+    const tiltCards = document.querySelectorAll('.tilt-card');
+    tiltCards.forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        if (window.matchMedia('(hover: none)').matches) return;
+        const cardRect = card.getBoundingClientRect();
+        const x = (e.clientX - cardRect.left) / cardRect.width - 0.5;
+        const y = (e.clientY - cardRect.top) / cardRect.height - 0.5;
+        card.style.transform = `perspective(1000px) rotateX(${(y * -15).toFixed(2)}deg) rotateY(${(x * 15).toFixed(2)}deg) translateY(-8px) scale3d(1.02, 1.02, 1.02)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0) scale3d(1, 1, 1)';
+      });
+    });
+  }
+  
+  initializeTilt();
+
+  // 2. Scanned Menu Lightbox/Modal Functions
+  function openMenuModal(src) {
+    const modal = document.getElementById('menu-modal');
+    const modalImg = document.getElementById('modal-img');
+    modal.style.display = 'flex';
+    modalImg.src = src;
+    document.body.style.overflow = 'hidden'; // Stop scrolling
+  }
+
+  function closeMenuModal() {
+    const modal = document.getElementById('menu-modal');
+    const modalImg = document.getElementById('modal-img');
+    modal.style.display = 'none';
+    modalImg.src = '';
+    document.body.style.overflow = 'auto'; // Resume scrolling
+  }
+</script>

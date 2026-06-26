@@ -1,0 +1,452 @@
+<%- include('partials/header', { title: "Admin Panel | CHICK'N'BUN'S", description: "Manage CHICK'N'BUN'S menu items. Add and remove items securely." }) %>
+
+<style>
+  .admin-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 6rem;
+  }
+  
+  .admin-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 3rem;
+    margin-top: 2rem;
+  }
+  
+  @media (max-width: 968px) {
+    .admin-grid {
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+  }
+  
+  .auth-section {
+    max-width: 500px;
+    margin: 0 auto 3rem;
+    text-align: center;
+    padding: 2rem;
+  }
+  
+  .admin-title {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .form-card {
+    padding: 2.5rem;
+    border-radius: 20px;
+  }
+  
+  .items-list-card {
+    padding: 2.5rem;
+    border-radius: 20px;
+    height: 700px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .items-list-wrapper {
+    overflow-y: auto;
+    flex: 1;
+    margin-top: 1.5rem;
+    padding-right: 0.5rem;
+  }
+  
+  /* Custom scrollbar for items list wrapper */
+  .items-list-wrapper::-webkit-scrollbar {
+    width: 6px;
+  }
+  .items-list-wrapper::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.02);
+  }
+  .items-list-wrapper::-webkit-scrollbar-thumb {
+    background: rgba(255, 170, 0, 0.2);
+    border-radius: 3px;
+  }
+  
+  .admin-item-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    transition: var(--transition-fast);
+  }
+  
+  .admin-item-row:hover {
+    background: rgba(255, 255, 255, 0.02);
+  }
+  
+  .admin-item-info h4 {
+    font-size: 0.95rem;
+    margin-bottom: 0.2rem;
+    color: var(--text-primary);
+  }
+  
+  .admin-item-info p {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+  }
+  
+  .edit-btn {
+    background: rgba(255, 170, 0, 0.15) !important;
+    border: 1px solid rgba(255, 170, 0, 0.3) !important;
+    color: #ffaa00 !important;
+    padding: 0.4rem 1rem !important;
+    font-size: 0.8rem !important;
+    border-radius: 6px !important;
+    cursor: pointer;
+    font-weight: 700;
+    transition: var(--transition-fast);
+  }
+  
+  .edit-btn:hover {
+    background: #ffaa00 !important;
+    color: #000 !important;
+    box-shadow: 0 0 15px rgba(255, 170, 0, 0.4);
+  }
+
+  .delete-btn {
+    background: rgba(239, 68, 68, 0.15) !important;
+    border: 1px solid rgba(239, 68, 68, 0.3) !important;
+    color: #ef4444 !important;
+    padding: 0.4rem 1rem !important;
+    font-size: 0.8rem !important;
+    border-radius: 6px !important;
+    cursor: pointer;
+    font-weight: 700;
+    transition: var(--transition-fast);
+  }
+  
+  .delete-btn:hover {
+    background: #ef4444 !important;
+    color: #fff !important;
+    box-shadow: 0 0 15px rgba(239, 68, 68, 0.4);
+  }
+  
+  .admin-message {
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    display: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-align: center;
+  }
+  
+  .msg-success {
+    background: rgba(16, 185, 129, 0.15);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    color: #10b981;
+  }
+  
+  .msg-error {
+    background: rgba(239, 68, 68, 0.15);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    color: #ef4444;
+  }
+  
+  .search-input {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+  
+  /* Bestseller checkbox styling */
+  .checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    cursor: pointer;
+    margin-top: 0.5rem;
+  }
+  
+  .checkbox-group input {
+    width: auto;
+    cursor: pointer;
+  }
+</style>
+
+<main class="admin-container scroll-reveal reveal-float-up">
+  
+  <section style="text-align: center; margin-bottom: 3rem;">
+    <div class="hero-tag">Management Portal</div>
+    <h1 class="admin-title text-gradient">Lounge Admin Panel</h1>
+    <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">
+      Add or remove menu items from the interactive digital menu. Updates sync to the web server immediately.
+    </p>
+  </section>
+
+  <!-- Global Password Check Card -->
+  <div class="auth-section glass-panel">
+    <h3 style="margin-bottom: 1rem; font-size: 1.1rem; letter-spacing: 0.05em;">Enter Authorization Password</h3>
+    <input type="password" id="admin-pass" class="form-input" placeholder="••••••••" style="text-align: center; font-size: 1.2rem; max-width: 320px;" value="">
+    <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.6rem;">Required for adding or removing items</p>
+  </div>
+
+  <div class="admin-grid">
+    <!-- Left Panel: Add New Item Form -->
+    <div class="form-card glass-panel">
+      <h3 id="form-title" style="margin-bottom: 1.5rem; font-size: 1.2rem;">Add New Menu Item</h3>
+      
+      <div class="admin-message" id="add-msg"></div>
+      
+      <form id="add-item-form">
+        <input type="hidden" id="old-item-name" value="">
+        <div class="form-group">
+          <label for="item-name">Item Name</label>
+          <input type="text" id="item-name" class="form-input" placeholder="e.g. Tandoori Chicken Wings" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="item-price">Price (Include Rupee Symbol)</label>
+          <input type="text" id="item-price" class="form-input" placeholder="e.g. ₹149" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="item-category">Menu Category</label>
+          <select id="item-category" class="form-input" style="background-color: var(--bg-darker); color: var(--text-primary); border: 1px solid var(--border-glass);" required>
+            <option value="burgers-pizzas">Burgers & Pizzas</option>
+            <option value="rolls-wraps">Rolls & Wraps</option>
+            <option value="momos-sandwiches">Momos & Sandwiches</option>
+            <option value="maggi-noodles">Maggi & Noodles</option>
+            <option value="beverages-desserts">Beverages & Shakes</option>
+          </select>
+        </div>
+        
+        <div class="form-group">
+          <label for="item-badge">Dietary Badge</label>
+          <select id="item-badge" class="form-input" style="background-color: var(--bg-darker); color: var(--text-primary); border: 1px solid var(--border-glass);" required>
+            <option value="Veg">Veg (Green)</option>
+            <option value="Non-Veg">Non-Veg (Red)</option>
+          </select>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <input type="checkbox" id="item-bestseller">
+          <label for="item-bestseller" style="margin-bottom: 0;">Mark as Bestseller ★</label>
+        </div>
+        
+        <div class="form-group">
+          <label for="item-desc">Item Description</label>
+          <textarea id="item-desc" class="form-input" placeholder="Brief description of ingredients or quantity..." style="min-height: 80px;" required></textarea>
+        </div>
+        
+        <button type="submit" id="submit-btn" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Add Item to Menu</button>
+        <button type="button" id="cancel-edit-btn" class="btn" style="width: 100%; margin-top: 0.5rem; display: none; background: rgba(255, 255, 255, 0.05); color: var(--text-secondary); border: 1px solid var(--border-glass);">Cancel Edit</button>
+      </form>
+    </div>
+
+    <!-- Right Panel: Remove Items Panel -->
+    <div class="items-list-card glass-panel">
+      <h3 style="font-size: 1.2rem;">Remove Existing Items</h3>
+      <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1rem;">Delete items from the live database. Scroll to explore or search below.</p>
+      
+      <input type="text" id="item-search" class="form-input search-input" placeholder="Search items by name...">
+      
+      <div class="admin-message" id="del-msg"></div>
+
+      <div class="items-list-wrapper" id="admin-items-container">
+        <% if (typeof menuItems !== 'undefined' && menuItems.length > 0) { %>
+          <% menuItems.forEach(item => { %>
+            <div class="admin-item-row" data-name="<%= item.name.toLowerCase() %>">
+              <div class="admin-item-info">
+                <h4><%= item.name %></h4>
+                <p><%= item.price %> | <%= item.category %> | <%= item.badge %> <%= item.isBestseller ? '★' : '' %></p>
+              </div>
+              <div style="display: flex; gap: 0.5rem;">
+                <button class="edit-btn" 
+                        data-item-name="<%= item.name %>"
+                        data-item-price="<%= item.price %>"
+                        data-item-category="<%= item.category %>"
+                        data-item-badge="<%= item.badge %>"
+                        data-item-bestseller="<%= item.isBestseller ? 'true' : 'false' %>"
+                        data-item-desc="<%= item.description %>"
+                        onclick="initiateEdit(this)">Edit</button>
+                <button class="delete-btn" onclick="deleteItem('<%= item.name %>')">Delete</button>
+              </div>
+            </div>
+          <% }); %>
+        <% } else { %>
+          <div style="text-align: center; color: var(--text-muted); padding: 3rem 0;">No menu items found. Please run the server.</div>
+        <% } %>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<%- include('partials/footer') %>
+
+<script>
+  // 1. Search filter functionality
+  document.getElementById('item-search').addEventListener('input', (e) => {
+    const query = e.target.value.toLowerCase();
+    const rows = document.querySelectorAll('.admin-item-row');
+    rows.forEach(row => {
+      const name = row.getAttribute('data-name');
+      if (name.includes(query)) {
+        row.style.display = 'flex';
+      } else {
+        row.style.display = 'none';
+      }
+    });
+  });
+
+  // Helper to show status message
+  function showMessage(elementId, text, isSuccess) {
+    const el = document.getElementById(elementId);
+    el.innerText = text;
+    el.className = `admin-message ${isSuccess ? 'msg-success' : 'msg-error'}`;
+    el.style.display = 'block';
+    
+    // Hide message after 5 seconds
+    setTimeout(() => {
+      el.style.display = 'none';
+    }, 5000);
+  }
+
+  // 2. Submit Add/Edit Item Form
+  document.getElementById('add-item-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    
+    const password = document.getElementById('admin-pass').value;
+    if (!password) {
+      showMessage('add-msg', 'Please enter your Admin Password above.', false);
+      return;
+    }
+    
+    const oldName = document.getElementById('old-item-name').value;
+    const isEdit = oldName !== "";
+
+    const payload = {
+      password: password,
+      item: {
+        name: document.getElementById('item-name').value.trim(),
+        price: document.getElementById('item-price').value.trim(),
+        category: document.getElementById('item-category').value,
+        badge: document.getElementById('item-badge').value,
+        isBestseller: document.getElementById('item-bestseller').checked,
+        description: document.getElementById('item-desc').value.trim()
+      }
+    };
+
+    if (isEdit) {
+      payload.oldName = oldName;
+    }
+    
+    try {
+      const url = isEdit ? '/api/admin/menu/update' : '/api/admin/menu/add';
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      
+      const data = await res.json();
+      if (res.ok) {
+        const actionWord = isEdit ? 'updated' : 'added';
+        showMessage('add-msg', `Success! Item ${actionWord} successfully. Rebuilding static pages...`, true);
+        document.getElementById('add-item-form').reset();
+        document.getElementById('old-item-name').value = "";
+        
+        // Reset form controls
+        document.getElementById('form-title').innerText = "Add New Menu Item";
+        document.getElementById('submit-btn').innerText = "Add Item to Menu";
+        document.getElementById('cancel-edit-btn').style.display = "none";
+        
+        // Wait 2.5 seconds for static rebuild, then reload page to show updated list
+        setTimeout(() => {
+          window.location.reload();
+        }, 2500);
+      } else {
+        showMessage('add-msg', data.error || `Failed to ${isEdit ? 'update' : 'add'} item.`, false);
+      }
+    } catch (err) {
+      showMessage('add-msg', 'Network error connecting to Express server API.', false);
+    }
+  });
+
+  // 3. Initiate Edit Mode
+  function initiateEdit(btn) {
+    const name = btn.getAttribute('data-item-name');
+    const price = btn.getAttribute('data-item-price');
+    const category = btn.getAttribute('data-item-category');
+    const badge = btn.getAttribute('data-item-badge');
+    const isBestseller = btn.getAttribute('data-item-bestseller') === 'true';
+    const description = btn.getAttribute('data-item-desc');
+
+    // Populate form fields
+    document.getElementById('old-item-name').value = name;
+    document.getElementById('item-name').value = name;
+    document.getElementById('item-price').value = price;
+    document.getElementById('item-category').value = category;
+    document.getElementById('item-badge').value = badge;
+    document.getElementById('item-bestseller').checked = isBestseller;
+    document.getElementById('item-desc').value = description;
+
+    // Change form state to Edit
+    document.getElementById('form-title').innerText = "Edit Menu Item";
+    document.getElementById('submit-btn').innerText = "Save Changes";
+    document.getElementById('cancel-edit-btn').style.display = "block";
+
+    // Scroll to form card
+    window.scrollTo({
+      top: document.getElementById('form-title').offsetTop - 100,
+      behavior: 'smooth'
+    });
+  }
+
+  // 4. Cancel Edit Mode
+  document.getElementById('cancel-edit-btn').addEventListener('click', () => {
+    // Reset form fields
+    document.getElementById('add-item-form').reset();
+    document.getElementById('old-item-name').value = "";
+
+    // Revert form state to Add
+    document.getElementById('form-title').innerText = "Add New Menu Item";
+    document.getElementById('submit-btn').innerText = "Add Item to Menu";
+    document.getElementById('cancel-edit-btn').style.display = "none";
+  });
+
+  // 5. Delete Item Action
+  async function deleteItem(itemName) {
+    const password = document.getElementById('admin-pass').value;
+    if (!password) {
+      showMessage('del-msg', 'Please enter your Admin Password in the field above first.', false);
+      window.scrollTo({ top: document.querySelector('.auth-section').offsetTop - 100, behavior: 'smooth' });
+      return;
+    }
+    
+    if (!confirm(`Are you sure you want to remove "${itemName}" from the menu?`)) {
+      return;
+    }
+    
+    const payload = {
+      password: password,
+      name: itemName
+    };
+    
+    try {
+      const res = await fetch('/api/admin/menu/delete', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      
+      const data = await res.json();
+      if (res.ok) {
+        showMessage('del-msg', `Success! "${itemName}" removed. Rebuilding static pages...`, true);
+        
+        // Wait 2.5 seconds for static rebuild, then reload page
+        setTimeout(() => {
+          window.location.reload();
+        }, 2500);
+      } else {
+        showMessage('del-msg', data.error || 'Failed to delete item.', false);
+      }
+    } catch (err) {
+      showMessage('del-msg', 'Network error connecting to Express server API.', false);
+    }
+  }
+</script>
